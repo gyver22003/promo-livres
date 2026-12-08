@@ -23,8 +23,10 @@
         "media/2026-12-08-chase-fr.mp4"
       ],
       "scheduledAt": "2026-12-08T11:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:05.572Z"
+      "status": "published",
+      "createdAt": "2026-12-08T02:39:05.572Z",
+      "publishedAt": "2026-12-08T11:42:31.426Z",
+      "igMediaId": "17916720324664586"
     },
     {
       "id": "chase-fr-tt",
