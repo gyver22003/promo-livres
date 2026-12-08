@@ -70,8 +70,9 @@
         "media/2026-12-08-chase-en.mp4"
       ],
       "scheduledAt": "2026-12-08T17:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:05.582Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:39:05.582Z",
+      "publishedAt": "2026-12-08T18:42:42Z"
     },
     {
       "id": "besoin-fr-ig",
@@ -106,8 +107,9 @@
         "media/2026-12-08-besoin-fr-4.jpg"
       ],
       "scheduledAt": "2026-12-08T17:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:05.616Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:39:05.616Z",
+      "publishedAt": "2026-12-08T18:42:42Z"
     },
     {
       "id": "besoin-en-ig",
