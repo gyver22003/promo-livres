@@ -1,0 +1,24 @@
+name: Tester la connexion Instagram
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lire le compte Instagram relié (ne publie rien)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          node -e '
+            const t = process.env.IG_TOKEN || "";
+            const host = t.startsWith("EAA") ? "https://graph.facebook.com/v25.0" : "https://graph.instagram.com/v25.0";
+            fetch(host + "/" + process.env.IG_USER_ID + "?fields=username,media_count&access_token=" + t)
+              .then(r => r.json())
+              .then(j => {
+                if (j.error) { console.error("ÉCHEC :", j.error.message); process.exit(1); }
+                console.log("Connexion OK — compte :", j.username, "— publications :", j.media_count);
+              });
+          '
