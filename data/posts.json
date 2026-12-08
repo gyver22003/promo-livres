@@ -1,0 +1,7 @@
+{
+  "books": [
+    { "id": "rayonnement", "title": "La Loi du Rayonnement", "color": "#d4af37" },
+    { "id": "anachronie", "title": "Anachronie — Tome 1 : La Crue", "color": "#7fb3d5" }
+  ],
+  "posts": []
+}
