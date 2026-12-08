@@ -190,7 +190,12 @@ async function commitChange(message, mutate, { add = [], remove = [] } = {}) {
   throw new Error("Impossible d'enregistrer, réessaie dans un instant.");
 }
 async function load() {
-  if (!cfg.owner || !cfg.repo || !cfg.token) { tab = 'settings'; render(); return; }
+  if (!cfg.token) {
+    // Mode lecture seule (téléphone sans clé) : on lit la liste publiée sur le site.
+    try { state = await (await fetch('data/posts.json', { cache: 'no-store' })).json(); $('#syncState').textContent = 'Lecture seule'; }
+    catch (e) { $('#syncState').textContent = 'Hors ligne'; }
+    render(); return;
+  }
   $('#syncState').textContent = 'Synchronisation…';
   try {
     state = await readPosts(await headSha());
@@ -367,6 +372,7 @@ async function act(action, id, el) {
     if (action === 'expand') { el.classList.toggle('open'); return; }
     if (action === 'copy') { await navigator.clipboard.writeText(fullCaption(p)); toast('Texte copié ✓'); return; }
     if (action === 'share') return shareTikTok(p, el);
+    if (['done', 'retry', 'move', 'del'].includes(action) && !cfg.token) { toast('Action réservée au PC (clé GitHub dans Réglages).', 4000); return; }
     if (action === 'done') {
       await commitChange('Post marqué publié', (d) => { const x = d.posts.find((y) => y.id === id); if (x) { x.status = 'done_manual'; x.publishedAt = new Date().toISOString(); delete x.error; } });
       toast('Marqué comme publié ✓');
