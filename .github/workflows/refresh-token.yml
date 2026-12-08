@@ -1,0 +1,20 @@
+name: Renouveler la clé Instagram
+
+on:
+  schedule:
+    - cron: '17 3 * * 1'   # chaque lundi vers 3 h (UTC)
+  workflow_dispatch: {}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Renouveler la clé
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_ADMIN_TOKEN }}
+        run: node scripts/refresh-token.mjs
