@@ -7,6 +7,10 @@ if (!token) {
   console.log('Pas encore de clé Instagram : rien à renouveler.');
   process.exit(0);
 }
+if (token.startsWith('EAA')) {
+  console.log("Clé Meta permanente (n'expire jamais) : rien à renouveler.");
+  process.exit(0);
+}
 
 const url = new URL('https://graph.instagram.com/refresh_access_token');
 url.searchParams.set('grant_type', 'ig_refresh_token');

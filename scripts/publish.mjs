@@ -6,7 +6,9 @@ const TOKEN = process.env.IG_TOKEN;
 const IG_USER_ID = process.env.IG_USER_ID || 'me';
 const [OWNER, REPO] = (process.env.GITHUB_REPOSITORY || '/').split('/');
 const SITE_URL = (process.env.SITE_URL || `https://${OWNER}.github.io/${REPO}`).replace(/\/$/, '');
-const API = 'https://graph.instagram.com' + (process.env.IG_API_VERSION ? '/' + process.env.IG_API_VERSION : '');
+// Clé « EAA… » (connexion unifiée Meta) → graph.facebook.com ; clé « IG… » → graph.instagram.com.
+const API_HOST = (TOKEN || '').startsWith('EAA') ? 'https://graph.facebook.com' : 'https://graph.instagram.com';
+const API = API_HOST + '/' + (process.env.IG_API_VERSION || 'v25.0');
 const POSTS_FILE = 'data/posts.json';
 const DRY_RUN = process.env.DRY_RUN === '1';
 
