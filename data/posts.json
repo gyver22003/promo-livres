@@ -1,7 +1,140 @@
 {
   "books": [
-    { "id": "rayonnement", "title": "La Loi du Rayonnement", "color": "#d4af37" },
-    { "id": "anachronie", "title": "Anachronie — Tome 1 : La Crue", "color": "#7fb3d5" }
+    {
+      "id": "rayonnement",
+      "title": "La Loi du Rayonnement",
+      "color": "#d4af37"
+    },
+    {
+      "id": "anachronie",
+      "title": "Anachronie — Tome 1 : La Crue",
+      "color": "#7fb3d5"
+    }
   ],
-  "posts": []
+  "posts": [
+    {
+      "id": "chase-fr-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Tu cours après l’amour. Après l’argent. Après la reconnaissance.\nEt plus tu cours, plus tout s’éloigne. 🦋\n\nCe n’est pas de la malchance. C’est une loi : on ne peut pas attraper ce que l’on poursuit. La poursuite est l’aveu même du manque.\n\nArrête de chasser. Commence à rayonner.\n\n📖 « La Loi du Rayonnement » — Renaud Girard\n👉 Disponible sur Amazon · lien en bio",
+      "hashtags": "#loidelattraction #developpementpersonnel #vibration #manifestation #spiritualite #abondance #confianceensoi #bookstagram #booktok #livre #lecture #livrefrancais",
+      "media": [
+        "media/2026-12-08-chase-fr.mp4"
+      ],
+      "scheduledAt": "2026-12-08T11:30:00.000Z",
+      "status": "planned",
+      "createdAt": "2026-12-08T02:39:05.572Z"
+    },
+    {
+      "id": "chase-fr-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Tu cours après l’amour. Après l’argent. Après la reconnaissance.\nEt plus tu cours, plus tout s’éloigne. 🦋\n\nCe n’est pas de la malchance. C’est une loi : on ne peut pas attraper ce que l’on poursuit. La poursuite est l’aveu même du manque.\n\nArrête de chasser. Commence à rayonner.\n\n📖 « La Loi du Rayonnement » — Renaud Girard\n👉 Disponible sur Amazon · lien en bio",
+      "hashtags": "#loidelattraction #developpementpersonnel #vibration #manifestation #spiritualite #abondance #confianceensoi #bookstagram #booktok #livre #lecture #livrefrancais",
+      "media": [
+        "media/2026-12-08-chase-fr.mp4"
+      ],
+      "scheduledAt": "2026-12-08T11:30:00.000Z",
+      "status": "planned",
+      "createdAt": "2026-12-08T02:39:05.572Z"
+    },
+    {
+      "id": "chase-en-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "You chase love. You chase money. You chase recognition.\nAnd the harder you run, the further it all moves away. 🦋\n\nIt’s not bad luck. It’s a law: you can’t catch what you’re chasing. The pursuit is the very admission of absence.\n\nStop chasing. Start radiating.\n\n📖 “The Law of Radiance” — Renaud Girard\n👉 Available on Amazon · link in bio",
+      "hashtags": "#lawofattraction #manifestation #selfgrowth #personaldevelopment #vibration #spirituality #abundance #mindset #booktok #bookstagram #selfhelpbooks #mustread",
+      "media": [
+        "media/2026-12-08-chase-en.mp4"
+      ],
+      "scheduledAt": "2026-12-08T17:00:00.000Z",
+      "status": "planned",
+      "createdAt": "2026-12-08T02:39:05.582Z"
+    },
+    {
+      "id": "chase-en-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "You chase love. You chase money. You chase recognition.\nAnd the harder you run, the further it all moves away. 🦋\n\nIt’s not bad luck. It’s a law: you can’t catch what you’re chasing. The pursuit is the very admission of absence.\n\nStop chasing. Start radiating.\n\n📖 “The Law of Radiance” — Renaud Girard\n👉 Available on Amazon · link in bio",
+      "hashtags": "#lawofattraction #manifestation #selfgrowth #personaldevelopment #vibration #spirituality #abundance #mindset #booktok #bookstagram #selfhelpbooks #mustread",
+      "media": [
+        "media/2026-12-08-chase-en.mp4"
+      ],
+      "scheduledAt": "2026-12-08T17:00:00.000Z",
+      "status": "planned",
+      "createdAt": "2026-12-08T02:39:05.582Z"
+    },
+    {
+      "id": "besoin-fr-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Ton besoin fait fuir tout ce que tu veux. 😶\n\nLe besoin dit : « Sans cela, je ne suis rien. » → énergie d’esclave.\nLe désir dit : « Je suis déjà bien, ce serait la cerise sur le gâteau. » → énergie de Roi.\n\nMême objet. Signal opposé. L’un attire, l’autre repousse.\nGlisse jusqu’au bout 👉\n\n📖 « La Loi du Rayonnement » — Renaud Girard\n👉 Disponible sur Amazon · lien en bio",
+      "hashtags": "#loidelattraction #developpementpersonnel #vibration #manifestation #spiritualite #abondance #confianceensoi #bookstagram #booktok #livre #lecture #livrefrancais",
+      "media": [
+        "media/2026-12-08-besoin-fr-1.jpg",
+        "media/2026-12-08-besoin-fr-2.jpg",
+        "media/2026-12-08-besoin-fr-3.jpg",
+        "media/2026-12-08-besoin-fr-4.jpg"
+      ],
+      "scheduledAt": "2026-12-08T17:30:00.000Z",
+      "status": "planned",
+      "createdAt": "2026-12-08T02:39:05.616Z"
+    },
+    {
+      "id": "besoin-fr-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Ton besoin fait fuir tout ce que tu veux. 😶\n\nLe besoin dit : « Sans cela, je ne suis rien. » → énergie d’esclave.\nLe désir dit : « Je suis déjà bien, ce serait la cerise sur le gâteau. » → énergie de Roi.\n\nMême objet. Signal opposé. L’un attire, l’autre repousse.\nGlisse jusqu’au bout 👉\n\n📖 « La Loi du Rayonnement » — Renaud Girard\n👉 Disponible sur Amazon · lien en bio",
+      "hashtags": "#loidelattraction #developpementpersonnel #vibration #manifestation #spiritualite #abondance #confianceensoi #bookstagram #booktok #livre #lecture #livrefrancais",
+      "media": [
+        "media/2026-12-08-besoin-fr-1.jpg",
+        "media/2026-12-08-besoin-fr-2.jpg",
+        "media/2026-12-08-besoin-fr-3.jpg",
+        "media/2026-12-08-besoin-fr-4.jpg"
+      ],
+      "scheduledAt": "2026-12-08T17:30:00.000Z",
+      "status": "planned",
+      "createdAt": "2026-12-08T02:39:05.616Z"
+    },
+    {
+      "id": "besoin-en-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "Your need repels everything you want. 😶\n\nNeed says: “Without it, I am nothing.” → the energy of a slave.\nDesire says: “I’m already well, it would be the icing on the cake.” → the energy of a King.\n\nSame object. Opposite signal. One attracts, the other repels.\nSwipe to the end 👉\n\n📖 “The Law of Radiance” — Renaud Girard\n👉 Available on Amazon · link in bio",
+      "hashtags": "#lawofattraction #manifestation #selfgrowth #personaldevelopment #vibration #spirituality #abundance #mindset #booktok #bookstagram #selfhelpbooks #mustread",
+      "media": [
+        "media/2026-12-08-besoin-en-1.jpg",
+        "media/2026-12-08-besoin-en-2.jpg",
+        "media/2026-12-08-besoin-en-3.jpg",
+        "media/2026-12-08-besoin-en-4.jpg"
+      ],
+      "scheduledAt": "2026-12-08T22:30:00.000Z",
+      "status": "planned",
+      "createdAt": "2026-12-08T02:39:05.646Z"
+    },
+    {
+      "id": "besoin-en-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "Your need repels everything you want. 😶\n\nNeed says: “Without it, I am nothing.” → the energy of a slave.\nDesire says: “I’m already well, it would be the icing on the cake.” → the energy of a King.\n\nSame object. Opposite signal. One attracts, the other repels.\nSwipe to the end 👉\n\n📖 “The Law of Radiance” — Renaud Girard\n👉 Available on Amazon · link in bio",
+      "hashtags": "#lawofattraction #manifestation #selfgrowth #personaldevelopment #vibration #spirituality #abundance #mindset #booktok #bookstagram #selfhelpbooks #mustread",
+      "media": [
+        "media/2026-12-08-besoin-en-1.jpg",
+        "media/2026-12-08-besoin-en-2.jpg",
+        "media/2026-12-08-besoin-en-3.jpg",
+        "media/2026-12-08-besoin-en-4.jpg"
+      ],
+      "scheduledAt": "2026-12-08T22:30:00.000Z",
+      "status": "planned",
+      "createdAt": "2026-12-08T02:39:05.646Z"
+    }
+  ]
 }
