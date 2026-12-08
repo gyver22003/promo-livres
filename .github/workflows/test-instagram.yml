@@ -20,5 +20,8 @@ jobs:
               .then(j => {
                 if (j.error) { console.error("ÉCHEC :", j.error.message); process.exit(1); }
                 console.log("Connexion OK — compte :", j.username, "— publications :", j.media_count);
-              });
+                return fetch(host + "/" + process.env.IG_USER_ID + "/media?fields=caption,timestamp,media_type&limit=1&access_token=" + t);
+              })
+              .then(r => r.json())
+              .then(j => { const m = (j.data || [])[0]; if (m) console.log("Dernier post (" + m.timestamp + ", " + m.media_type + ") :\n" + m.caption); });
           '
