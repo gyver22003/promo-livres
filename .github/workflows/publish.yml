@@ -1,12 +1,16 @@
 name: Publier sur Instagram
 
+# Les tâches programmées de GitHub peuvent être retardées de plusieurs heures.
+# Pour être à l'heure, ce robot tourne en continu : il vérifie toutes les 4 minutes
+# pendant ~5 h 45, puis se relance lui-même. Le « schedule » ne sert que de filet de secours.
 on:
   schedule:
-    - cron: '*/15 * * * *'   # toutes les 15 minutes (GitHub peut décaler de quelques minutes)
+    - cron: '7 */3 * * *'
   workflow_dispatch: {}
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: publish
@@ -15,25 +19,32 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Publier les posts arrivés à échéance
+      - name: Publier les posts à l'heure (boucle de ~5 h 45)
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: node scripts/publish.mjs
-      - name: Enregistrer le statut des posts
         run: |
-          if ! git diff --quiet data/posts.json; then
-            git config user.name "promo-bot"
-            git config user.email "promo-bot@users.noreply.github.com"
-            git add data/posts.json
-            git commit -m "Statut des publications mis à jour"
-            for i in 1 2 3; do
-              git pull --rebase && git push && break
-              sleep 5
-            done
-          fi
+          git config user.name "promo-bot"
+          git config user.email "promo-bot@users.noreply.github.com"
+          end=$((SECONDS + 20700))
+          while [ $SECONDS -lt $end ]; do
+            git pull -q --rebase || true
+            node scripts/publish.mjs || true
+            if ! git diff --quiet data/posts.json; then
+              git add data/posts.json
+              git commit -q -m "Statut des publications mis à jour"
+              for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+            fi
+            sleep 240
+          done
+      - name: Se relancer pour la suite
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --repo "$GITHUB_REPOSITORY" --ref main
