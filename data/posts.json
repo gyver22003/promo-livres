@@ -39,8 +39,9 @@
         "media/2026-12-08-chase-fr.mp4"
       ],
       "scheduledAt": "2026-12-08T11:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:05.572Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:39:05.572Z",
+      "publishedAt": "2026-12-08T12:45:08Z"
     },
     {
       "id": "chase-en-ig",
