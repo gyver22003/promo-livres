@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1530">
+<title>Promo Livres</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>
+  :root {
+    --bg: #0b1530; --bg2: #121f42; --bg3: #1a2a55; --line: #2a3b6b;
+    --gold: #d4af37; --gold2: #f1d77a; --text: #eef1f8; --muted: #9aa6c4;
+    --ok: #4cc38a; --warn: #f0a442; --err: #ef6b6b; --tt: #ff3b6b; --ig: #c56cf0;
+    --r: 14px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--bg);
+    border-bottom: 1px solid var(--line); padding: 12px 16px 0; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .3px; }
+  .brand img { width: 30px; height: 30px; border-radius: 8px; }
+  .brand small { color: var(--muted); font-weight: 400; margin-left: auto; font-size: 12px; }
+  nav { display: flex; gap: 4px; margin-top: 10px; overflow-x: auto; }
+  nav button { flex: 1; background: none; border: 0; color: var(--muted); padding: 10px 6px;
+    font: inherit; font-weight: 600; border-bottom: 2px solid transparent; white-space: nowrap; cursor: pointer; }
+  nav button.on { color: var(--gold2); border-color: var(--gold); }
+  main { max-width: 760px; margin: 0 auto; padding: 16px 16px 90px; }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  select, input, textarea { width: 100%; background: var(--bg2); color: var(--text);
+    border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font: inherit; }
+  .filters select { width: auto; flex: 1; min-width: 120px; }
+  textarea { min-height: 110px; resize: vertical; }
+  label { display: block; font-size: 13px; color: var(--muted); margin: 14px 0 6px; }
+  .row { display: flex; gap: 10px; } .row > * { flex: 1; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    background: var(--bg3); color: var(--text); border: 1px solid var(--line); border-radius: 10px;
+    padding: 9px 12px; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; }
+  .btn.gold { background: var(--gold); color: #1a1405; border-color: var(--gold); }
+  .btn.tt { background: var(--tt); border-color: var(--tt); color: #fff; }
+  .btn.small { padding: 6px 10px; font-size: 13px; }
+  .btn.ghost { background: none; }
+  .btn:disabled { opacity: .5; }
+  .day { margin: 18px 0 8px; color: var(--gold2); font-weight: 700; font-size: 14px; text-transform: capitalize; }
+  .card { background: var(--bg2); border: 1px solid var(--line); border-radius: var(--r);
+    padding: 12px; margin-bottom: 10px; display: flex; gap: 12px; }
+  .card.due { border-color: var(--tt); box-shadow: 0 0 0 1px var(--tt) inset; }
+  .thumb { width: 84px; height: 112px; flex: none; border-radius: 10px; background: var(--bg3);
+    overflow: hidden; display: grid; place-items: center; color: var(--muted); font-size: 12px; }
+  .thumb img, .thumb video { width: 100%; height: 100%; object-fit: cover; }
+  .body { flex: 1; min-width: 0; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12px; }
+  .tag { padding: 2px 8px; border-radius: 99px; background: var(--bg3); color: var(--muted); }
+  .tag.ig { color: var(--ig); } .tag.tt { color: var(--tt); }
+  .tag.ok { color: var(--ok); } .tag.err { color: var(--err); } .tag.warn { color: var(--warn); }
+  .caption { margin: 8px 0; white-space: pre-wrap; overflow: hidden; display: -webkit-box;
+    -webkit-line-clamp: 3; -webkit-box-orient: vertical; font-size: 14px; }
+  .caption.open { -webkit-line-clamp: unset; display: block; }
+  .actions { display: flex; flex-wrap: wrap; gap: 6px; }
+  .errmsg { color: var(--err); font-size: 13px; margin: 6px 0; }
+  .empty { text-align: center; color: var(--muted); padding: 40px 10px; }
+  .box { background: var(--bg2); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; margin-bottom: 14px; }
+  .box h3 { margin: 0 0 6px; font-size: 15px; color: var(--gold2); }
+  .muted { color: var(--muted); font-size: 13px; }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip { position: relative; }
+  .chip input { position: absolute; opacity: 0; }
+  .chip span { display: inline-block; padding: 8px 14px; border-radius: 99px; border: 1px solid var(--line);
+    background: var(--bg2); cursor: pointer; font-weight: 600; }
+  .chip input:checked + span { border-color: var(--gold); color: var(--gold2); background: var(--bg3); }
+  .previews { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  .previews .thumb { width: 70px; height: 92px; }
+  .count { text-align: right; font-size: 12px; color: var(--muted); }
+  .count.over { color: var(--err); }
+  #toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--bg3);
+    border: 1px solid var(--gold); color: var(--text); padding: 10px 16px; border-radius: 12px;
+    max-width: 90vw; display: none; z-index: 20; box-shadow: 0 8px 30px #0008; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
+  .stat { background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 10px; text-align: center; }
+  .stat b { display: block; font-size: 22px; color: var(--gold2); }
+  .stat span { font-size: 12px; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="icons/icon-192.png" alt=""> Promo Livres <small id="syncState"></small></div>
+  <nav>
+    <button data-tab="upcoming" class="on">À venir</button>
+    <button data-tab="new">Nouveau</button>
+    <button data-tab="history">Historique</button>
+    <button data-tab="settings">Réglages</button>
+  </nav>
+</header>
+<main id="view"></main>
+<div id="toast"></div>
+
+<script>
+// ---------- Configuration ----------
+const LS = 'promoLivres.config';
+function guessRepo() {
+  const h = location.hostname;
+  if (h.endsWith('.github.io')) {
+    return { owner: h.replace('.github.io', ''), repo: location.pathname.split('/').filter(Boolean)[0] || '' };
+  }
+  return { owner: '', repo: '' };
+}
+let cfg = Object.assign({ branch: 'main', token: '' }, guessRepo(), JSON.parse(localStorage.getItem(LS) || '{}'));
+const saveCfg = () => localStorage.setItem(LS, JSON.stringify(cfg));
+const siteUrl = () => `https://${cfg.owner}.github.io/${cfg.repo}/`;
+const mediaUrl = (p) => /^https?:/.test(p) ? p : siteUrl() + p;
+
+let state = { books: [], posts: [] };
+let tab = 'upcoming';
+let filters = { book: '', network: '', lang: '' };
+const shareCache = new Map();
+
+// ---------- Utilitaires ----------
+const $ = (s, el = document) => el.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+function toast(msg, ms = 3000) {
+  const t = $('#toast'); t.textContent = msg; t.style.display = 'block';
+  clearTimeout(toast.t); toast.t = setTimeout(() => (t.style.display = 'none'), ms);
+}
+const isVideo = (p) => /\.(mp4|mov|webm)$/i.test(p);
+const bookOf = (id) => state.books.find((b) => b.id === id) || { title: id, color: '#888' };
+const fmtTime = (iso) => new Date(iso).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
+const fmtDay = (iso) => new Date(iso).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+const fmtFull = (iso) => new Date(iso).toLocaleString('fr-FR', { dateStyle: 'medium', timeStyle: 'short' });
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+function fullCaption(p) { return p.hashtags ? `${p.caption}\n\n${p.hashtags}` : p.caption; }
+function localInputValue(d) {
+  const z = new Date(d.getTime() - d.getTimezoneOffset() * 60000);
+  return z.toISOString().slice(0, 16);
+}
+
+// ---------- GitHub ----------
+async function gh(path, opts = {}) {
+  const res = await fetch(`https://api.github.com/repos/${cfg.owner}/${cfg.repo}${path}`, {
+    ...opts,
+    cache: 'no-store',
+    headers: { Authorization: `Bearer ${cfg.token}`, Accept: 'application/vnd.github+json', ...(opts.headers || {}) },
+  });
+  if (!res.ok) {
+    const j = await res.json().catch(() => ({}));
+    const e = new Error(j.message || `Erreur GitHub ${res.status}`); e.status = res.status; throw e;
+  }
+  return opts.raw ? res.text() : res.json();
+}
+async function headSha() { return (await gh(`/git/ref/heads/${cfg.branch}`)).object.sha; }
+async function readPosts(sha) {
+  const txt = await gh(`/contents/data/posts.json?ref=${sha}`, { raw: true, headers: { Accept: 'application/vnd.github.raw+json' } });
+  return JSON.parse(txt);
+}
+function fileToBase64(file) {
+  return new Promise((ok, ko) => {
+    const r = new FileReader();
+    r.onload = () => ok(String(r.result).split(',')[1]);
+    r.onerror = ko; r.readAsDataURL(file);
+  });
+}
+// Modifie posts.json (et ajoute/supprime des fichiers) en un seul enregistrement, en repartant
+// toujours de la dernière version en ligne pour ne rien écraser.
+async function commitChange(message, mutate, { add = [], remove = [] } = {}) {
+  const blobs = [];
+  for (const f of add) {
+    const { sha } = await gh('/git/blobs', { method: 'POST', body: JSON.stringify({ content: f.base64, encoding: 'base64' }) });
+    blobs.push({ path: f.path, mode: '100644', type: 'blob', sha });
+  }
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const parent = await headSha();
+    const commit = await gh(`/git/commits/${parent}`);
+    const data = await readPosts(parent);
+    mutate(data);
+    const tree = [
+      ...blobs,
+      ...remove.map((path) => ({ path, mode: '100644', type: 'blob', sha: null })),
+      { path: 'data/posts.json', mode: '100644', type: 'blob', content: JSON.stringify(data, null, 2) + '\n' },
+    ];
+    const newTree = await gh('/git/trees', { method: 'POST', body: JSON.stringify({ base_tree: commit.tree.sha, tree }) });
+    const newCommit = await gh('/git/commits', { method: 'POST', body: JSON.stringify({ message, tree: newTree.sha, parents: [parent] }) });
+    try {
+      await gh(`/git/refs/heads/${cfg.branch}`, { method: 'PATCH', body: JSON.stringify({ sha: newCommit.sha }) });
+      state = data; return;
+    } catch (e) {
+      if (e.status !== 422) throw e; // 422 = quelqu'un a enregistré entre-temps : on recommence
+    }
+  }
+  throw new Error("Impossible d'enregistrer, réessaie dans un instant.");
+}
+async function load() {
+  if (!cfg.owner || !cfg.repo || !cfg.token) { tab = 'settings'; render(); return; }
+  $('#syncState').textContent = 'Synchronisation…';
+  try {
+    state = await readPosts(await headSha());
+    $('#syncState').textContent = 'À jour · ' + new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
+  } catch (e) {
+    $('#syncState').textContent = 'Hors ligne';
+    toast('Connexion GitHub impossible : ' + e.message, 5000);
+  }
+  render();
+}
+
+// ---------- Vues ----------
+function filtered(list) {
+  return list.filter((p) => (!filters.book || p.book === filters.book)
+    && (!filters.network || p.network === filters.network)
+    && (!filters.lang || p.lang === filters.lang));
+}
+function filterBar() {
+  return `<div class="filters">
+    <select id="fBook"><option value="">Tous les livres</option>${state.books.map((b) => `<option value="${b.id}" ${filters.book === b.id ? 'selected' : ''}>${esc(b.title)}</option>`).join('')}</select>
+    <select id="fNet"><option value="">Tous les réseaux</option><option value="instagram" ${filters.network === 'instagram' ? 'selected' : ''}>Instagram</option><option value="tiktok" ${filters.network === 'tiktok' ? 'selected' : ''}>TikTok</option></select>
+    <select id="fLang"><option value="">FR + US</option><option value="fr" ${filters.lang === 'fr' ? 'selected' : ''}>Français</option><option value="en" ${filters.lang === 'en' ? 'selected' : ''}>Anglais (US)</option></select>
+  </div>`;
+}
+function statusTag(p) {
+  const now = Date.now();
+  if (p.status === 'published') return `<span class="tag ok">✓ Publié auto</span>`;
+  if (p.status === 'done_manual') return `<span class="tag ok">✓ Publié</span>`;
+  if (p.status === 'error') return `<span class="tag err">⚠ Échec</span>`;
+  if (Date.parse(p.scheduledAt) <= now) {
+    return p.network === 'tiktok' ? `<span class="tag warn">À publier maintenant</span>` : `<span class="tag warn">En cours d'envoi…</span>`;
+  }
+  return p.network === 'instagram' ? `<span class="tag">Programmé (auto)</span>` : `<span class="tag">Programmé (rappel)</span>`;
+}
+function thumb(p) {
+  const m = p.media?.[0];
+  if (!m) return `<div class="thumb">Pas de média</div>`;
+  const u = esc(mediaUrl(m));
+  return `<div class="thumb">${isVideo(m) ? `<video src="${u}#t=0.5" preload="metadata" muted playsinline></video>` : `<img src="${u}" loading="lazy" alt="">`}</div>`;
+}
+function card(p) {
+  const b = bookOf(p.book);
+  const due = p.status === 'planned' && p.network === 'tiktok' && Date.parse(p.scheduledAt) <= Date.now();
+  const done = ['published', 'done_manual'].includes(p.status);
+  const shareReady = shareCache.has(p.id);
+  return `<div class="card ${due ? 'due' : ''}" data-id="${p.id}">
+    ${thumb(p)}
+    <div class="body">
+      <div class="meta">
+        <span class="tag ${p.network === 'instagram' ? 'ig' : 'tt'}">${p.network === 'instagram' ? 'Instagram' : 'TikTok'}</span>
+        <span class="tag" style="color:${b.color}">${esc(b.title.split(' — ')[0])}</span>
+        <span class="tag">${p.lang === 'en' ? 'US' : 'FR'}</span>
+        ${statusTag(p)}
+        <span class="muted">${done && p.publishedAt ? fmtFull(p.publishedAt) : fmtTime(p.scheduledAt)}</span>
+      </div>
+      <div class="caption" data-act="expand">${esc(fullCaption(p))}</div>
+      ${p.error ? `<div class="errmsg">${esc(p.error)}</div>` : ''}
+      <div class="actions">
+        <button class="btn small" data-act="copy">Copier le texte</button>
+        ${p.network === 'tiktok' && !done ? `<button class="btn small tt" data-act="share">${shareReady ? 'Ouvrir TikTok ▶' : 'Préparer pour TikTok'}</button>` : ''}
+        ${!done ? `<button class="btn small" data-act="done">Marquer publié</button>` : ''}
+        ${p.status === 'error' ? `<button class="btn small gold" data-act="retry">Réessayer</button>` : ''}
+        ${!done ? `<button class="btn small ghost" data-act="move">Changer l'heure</button>` : ''}
+        <button class="btn small ghost" data-act="del">Supprimer</button>
+      </div>
+    </div>
+  </div>`;
+}
+function listView(posts, emptyMsg, desc) {
+  if (!posts.length) return filterBar() + `<div class="empty">${emptyMsg}</div>`;
+  let html = filterBar(), lastDay = '';
+  for (const p of posts) {
+    const iso = desc && p.publishedAt ? p.publishedAt : p.scheduledAt;
+    const d = fmtDay(iso);
+    if (d !== lastDay) { html += `<div class="day">${d}</div>`; lastDay = d; }
+    html += card(p);
+  }
+  return html;
+}
+function viewUpcoming() {
+  const list = filtered(state.posts.filter((p) => p.status === 'planned' || p.status === 'error'))
+    .sort((a, b) => Date.parse(a.scheduledAt) - Date.parse(b.scheduledAt));
+  const now = Date.now();
+  const tiktokDue = list.filter((p) => p.network === 'tiktok' && p.status === 'planned' && Date.parse(p.scheduledAt) <= now).length;
+  const week = list.filter((p) => Date.parse(p.scheduledAt) < now + 7 * 864e5).length;
+  const stats = `<div class="stats">
+    <div class="stat"><b>${list.length}</b><span>à venir</span></div>
+    <div class="stat"><b>${week}</b><span>sur 7 jours</span></div>
+    <div class="stat"><b style="color:${tiktokDue ? 'var(--tt)' : ''}">${tiktokDue}</b><span>TikTok à publier</span></div>
+  </div>`;
+  return stats + listView(list, 'Rien de programmé.<br><br><button class="btn gold" data-goto="new">Créer un post</button>');
+}
+function viewHistory() {
+  const list = filtered(state.posts.filter((p) => ['published', 'done_manual'].includes(p.status)))
+    .sort((a, b) => Date.parse(b.publishedAt || b.scheduledAt) - Date.parse(a.publishedAt || a.scheduledAt));
+  return listView(list, 'Aucune publication pour le moment.', true);
+}
+function viewNew() {
+  const start = new Date(Date.now() + 60 * 60000); start.setMinutes(0, 0, 0);
+  return `<form id="newForm">
+    <label>Livre</label>
+    <div class="chips">${state.books.map((b, i) => `<label class="chip"><input type="radio" name="book" value="${b.id}" ${i === 0 ? 'checked' : ''}><span>${esc(b.title.split(' — ')[0])}</span></label>`).join('')}</div>
+    <label>Réseaux</label>
+    <div class="chips">
+      <label class="chip"><input type="checkbox" name="net" value="instagram" checked><span>Instagram (auto)</span></label>
+      <label class="chip"><input type="checkbox" name="net" value="tiktok" checked><span>TikTok (rappel)</span></label>
+    </div>
+    <label>Langue</label>
+    <div class="chips">
+      <label class="chip"><input type="radio" name="lang" value="fr" checked><span>Français</span></label>
+      <label class="chip"><input type="radio" name="lang" value="en"><span>Anglais (US)</span></label>
+    </div>
+    <label>Photos ou vidéo (plusieurs photos = carrousel Instagram)</label>
+    <input type="file" id="files" accept="image/jpeg,image/png,video/mp4,video/quicktime" multiple>
+    <div class="previews" id="previews"></div>
+    <label>Texte du post</label>
+    <textarea id="caption" placeholder="L'accroche, le message, l'appel à l'action (lien en bio)…"></textarea>
+    <label>Hashtags</label>
+    <input id="hashtags" placeholder="#livre #booktok #lecture">
+    <div class="count" id="count"></div>
+    <label>Date et heure de publication</label>
+    <input type="datetime-local" id="when" value="${localInputValue(start)}">
+    <p class="muted">Instagram : publié automatiquement à cette heure (quelques minutes de décalage possibles).<br>TikTok : le post apparaît en rouge dans « À venir » à cette heure-là, prêt à envoyer.</p>
+    <button class="btn gold" style="width:100%;margin-top:8px" id="saveBtn">Programmer</button>
+  </form>`;
+}
+function viewSettings() {
+  return `<div class="box">
+      <h3>Connexion à GitHub</h3>
+      <p class="muted">À faire une seule fois sur chaque appareil (PC, téléphone). La clé reste sur l'appareil.</p>
+      <div class="row">
+        <div><label>Nom d'utilisateur GitHub</label><input id="sOwner" value="${esc(cfg.owner)}"></div>
+        <div><label>Nom du dépôt</label><input id="sRepo" value="${esc(cfg.repo)}"></div>
+      </div>
+      <label>Clé d'accès GitHub (commence par github_pat_)</label>
+      <input id="sToken" type="password" value="${esc(cfg.token)}" autocomplete="off">
+      <div class="actions" style="margin-top:12px">
+        <button class="btn gold" id="sSave">Enregistrer et tester</button>
+        ${cfg.token ? `<button class="btn ghost" id="sForget">Oublier la clé sur cet appareil</button>` : ''}
+      </div>
+    </div>
+    <div class="box">
+      <h3>Installer sur le téléphone</h3>
+      <p class="muted">Sur Android, ouvre cette page dans Chrome → menu ⋮ → « Ajouter à l'écran d'accueil ». L'appli aura sa propre icône.</p>
+    </div>
+    <div class="box">
+      <h3>Publication Instagram</h3>
+      <p class="muted">Gérée par GitHub toutes les 15 minutes, même PC éteint. Les clés Instagram se règlent dans GitHub (Settings → Secrets) : voir le guide.</p>
+    </div>`;
+}
+function render() {
+  document.querySelectorAll('nav button').forEach((b) => b.classList.toggle('on', b.dataset.tab === tab));
+  const v = $('#view');
+  v.innerHTML = tab === 'upcoming' ? viewUpcoming() : tab === 'history' ? viewHistory() : tab === 'new' ? viewNew() : viewSettings();
+  bind();
+}
+
+// ---------- Actions ----------
+function bind() {
+  ['fBook', 'fNet', 'fLang'].forEach((id) => {
+    const el = $('#' + id); if (!el) return;
+    el.onchange = () => { filters = { book: $('#fBook').value, network: $('#fNet').value, lang: $('#fLang').value }; render(); };
+  });
+  document.querySelectorAll('[data-goto]').forEach((b) => (b.onclick = () => { tab = b.dataset.goto; render(); }));
+  document.querySelectorAll('.card').forEach((c) => {
+    c.querySelectorAll('[data-act]').forEach((el) => (el.onclick = (ev) => { ev.preventDefault(); act(el.dataset.act, c.dataset.id, el); }));
+  });
+  if (tab === 'new') bindNew();
+  if (tab === 'settings') bindSettings();
+}
+async function act(action, id, el) {
+  const p = state.posts.find((x) => x.id === id); if (!p) return;
+  try {
+    if (action === 'expand') { el.classList.toggle('open'); return; }
+    if (action === 'copy') { await navigator.clipboard.writeText(fullCaption(p)); toast('Texte copié ✓'); return; }
+    if (action === 'share') return shareTikTok(p, el);
+    if (action === 'done') {
+      await commitChange('Post marqué publié', (d) => { const x = d.posts.find((y) => y.id === id); if (x) { x.status = 'done_manual'; x.publishedAt = new Date().toISOString(); delete x.error; } });
+      toast('Marqué comme publié ✓');
+    }
+    if (action === 'retry') {
+      await commitChange('Nouvel essai de publication', (d) => { const x = d.posts.find((y) => y.id === id); if (x) { x.status = 'planned'; x.attempts = 0; delete x.error; } });
+      toast('Nouvel essai au prochain passage (15 min max)');
+    }
+    if (action === 'move') {
+      const v = prompt('Nouvelle date et heure (format : 2026-12-24 18:30)', localInputValue(new Date(p.scheduledAt)).replace('T', ' '));
+      if (!v) return;
+      const d0 = new Date(v.replace(' ', 'T'));
+      if (isNaN(d0)) return toast('Date non comprise');
+      await commitChange('Post reprogrammé', (d) => { const x = d.posts.find((y) => y.id === id); if (x) { x.scheduledAt = d0.toISOString(); x.status = 'planned'; x.attempts = 0; delete x.error; } });
+      toast('Reprogrammé ✓');
+    }
+    if (action === 'del') {
+      if (!confirm('Supprimer ce post ?')) return;
+      const stillUsed = (m) => state.posts.some((x) => x.id !== id && x.media?.includes(m));
+      const remove = (p.media || []).filter((m) => !/^https?:/.test(m) && !stillUsed(m));
+      await commitChange('Post supprimé', (d) => { d.posts = d.posts.filter((y) => y.id !== id); }, { remove });
+      toast('Supprimé');
+    }
+    render();
+  } catch (e) { toast('Erreur : ' + e.message, 5000); }
+}
+async function shareTikTok(p, el) {
+  try {
+    await navigator.clipboard.writeText(fullCaption(p)).catch(() => {});
+    if (!shareCache.has(p.id)) {
+      el.disabled = true; el.textContent = 'Téléchargement…';
+      const files = [];
+      for (const m of p.media || []) {
+        const blob = await (await fetch(mediaUrl(m), { cache: 'no-store' })).blob();
+        files.push(new File([blob], m.split('/').pop(), { type: blob.type || (isVideo(m) ? 'video/mp4' : 'image/jpeg') }));
+      }
+      shareCache.set(p.id, files);
+      el.disabled = false; el.textContent = 'Ouvrir TikTok ▶';
+      toast('Prêt ! Le texte est copié. Appuie sur « Ouvrir TikTok ».');
+      return;
+    }
+    const files = shareCache.get(p.id);
+    if (navigator.canShare && navigator.canShare({ files })) {
+      await navigator.share({ files });
+      toast('Dans TikTok, colle le texte (appui long → Coller).', 6000);
+    } else {
+      toast("Ce navigateur ne permet pas le partage direct : utilise l'appli sur ton téléphone Android.", 6000);
+    }
+  } catch (e) {
+    if (e.name !== 'AbortError') toast('Erreur : ' + e.message, 5000);
+    el.disabled = false;
+  }
+}
+function bindNew() {
+  const files = $('#files'), prev = $('#previews'), cap = $('#caption'), tags = $('#hashtags'), count = $('#count');
+  const upd = () => {
+    const n = (cap.value + (tags.value ? '\n\n' + tags.value : '')).length;
+    const nTags = (tags.value.match(/#/g) || []).length;
+    count.textContent = `${n} / 2200 caractères · ${nTags} hashtag(s)${nTags > 30 ? ' — max 30 sur Instagram' : ''}`;
+    count.classList.toggle('over', n > 2200 || nTags > 30);
+  };
+  cap.oninput = tags.oninput = upd; upd();
+  files.onchange = () => {
+    prev.innerHTML = [...files.files].map((f) => {
+      const u = URL.createObjectURL(f);
+      return `<div class="thumb">${f.type.startsWith('video') ? `<video src="${u}" muted playsinline></video>` : `<img src="${u}" alt="">`}</div>`;
+    }).join('');
+  };
+  $('#newForm').onsubmit = async (ev) => {
+    ev.preventDefault();
+    const fd = new FormData(ev.target);
+    const nets = fd.getAll('net');
+    const list = [...files.files];
+    const when = new Date($('#when').value);
+    if (!nets.length) return toast('Choisis au moins un réseau');
+    if (!list.length) return toast('Ajoute une photo ou une vidéo');
+    if (!cap.value.trim()) return toast('Écris le texte du post');
+    if (isNaN(when)) return toast('Date invalide');
+    if (list.some((f) => f.size > 95 * 1024 * 1024)) return toast('Fichier trop lourd (95 Mo max)');
+    if (list.filter((f) => f.type.startsWith('video')).length > 0 && list.length > 1 && nets.includes('tiktok')) {
+      if (!confirm('TikTok ne publie qu\'une seule vidéo à la fois. Continuer quand même ?')) return;
+    }
+    const btn = $('#saveBtn'); btn.disabled = true; btn.textContent = 'Envoi des fichiers…';
+    try {
+      const stamp = new Date().toISOString().slice(0, 10);
+      const add = [];
+      for (const f of list) {
+        const ext = (f.name.split('.').pop() || 'bin').toLowerCase().replace(/[^a-z0-9]/g, '');
+        add.push({ path: `media/${stamp}-${uid()}.${ext}`, base64: await fileToBase64(f) });
+      }
+      const base = {
+        book: fd.get('book'), lang: fd.get('lang'), caption: cap.value.trim(), hashtags: tags.value.trim(),
+        media: add.map((a) => a.path), scheduledAt: when.toISOString(), status: 'planned', createdAt: new Date().toISOString(),
+      };
+      btn.textContent = 'Enregistrement…';
+      await commitChange('Nouveau post programmé', (d) => { for (const n of nets) d.posts.push({ id: uid(), network: n, ...base }); }, { add });
+      toast('Programmé ✓ (les médias seront en ligne d\'ici 1 à 2 minutes)', 4500);
+      tab = 'upcoming'; render();
+    } catch (e) {
+      toast('Erreur : ' + e.message, 6000); btn.disabled = false; btn.textContent = 'Programmer';
+    }
+  };
+}
+function bindSettings() {
+  $('#sSave').onclick = async () => {
+    cfg.owner = $('#sOwner').value.trim(); cfg.repo = $('#sRepo').value.trim(); cfg.token = $('#sToken').value.trim();
+    saveCfg();
+    try { await headSha(); toast('Connexion réussie ✓'); tab = 'upcoming'; load(); }
+    catch (e) { toast('Échec : ' + e.message, 5000); }
+  };
+  const f = $('#sForget');
+  if (f) f.onclick = () => { cfg.token = ''; saveCfg(); render(); toast('Clé effacée de cet appareil'); };
+}
+
+document.querySelectorAll('nav button').forEach((b) => (b.onclick = () => { tab = b.dataset.tab; render(); if (tab !== 'new' && tab !== 'settings') load(); }));
+document.addEventListener('visibilitychange', () => { if (!document.hidden && tab !== 'new' && tab !== 'settings') load(); });
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+render(); load();
+</script>
+</body>
+</html>
