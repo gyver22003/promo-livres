@@ -1,0 +1,36 @@
+name: Nettoyer les anciens fichiers
+
+on:
+  schedule:
+    - cron: '43 4 * * *'   # chaque nuit vers 5 h 43 (heure de Paris)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Supprimer les fichiers des posts de plus de 14 jours
+        run: node scripts/cleanup.mjs
+      - name: Enregistrer
+        run: |
+          git add -A media data/posts.json
+          if ! git diff --cached --quiet; then
+            git config user.name "promo-bot"
+            git config user.email "promo-bot@users.noreply.github.com"
+            git commit -m "Nettoyage des fichiers de plus de 14 jours"
+            for i in 1 2 3; do
+              git pull --rebase && git push && break
+              sleep 5
+            done
+          fi
