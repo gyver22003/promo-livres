@@ -144,8 +144,9 @@
         "media/2026-12-08-besoin-en-4.jpg"
       ],
       "scheduledAt": "2026-12-08T22:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:05.646Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:39:05.646Z",
+      "publishedAt": "2026-12-08T23:07:02Z"
     },
     {
       "id": "sourd-fr-ig",
