@@ -707,6 +707,174 @@
       "scheduledAt": "2026-12-14T22:30:00.000Z",
       "status": "planned",
       "createdAt": "2026-12-08T02:40:12.535Z"
+    },
+    {
+      "id": "teaser-fr-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Mardi, il va se passer quelque chose de rare. 🦋✨\nPendant 5 jours seulement.\n\nActive les notifications pour ne pas le rater 🔔\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #vibration #manifestation #spiritualite #abondance #confianceensoi #bookstagram #booktok #livre #lecture #livrefrancais #auteur #ecrivain #auteurfrancais #autoedition #auteurindependant #ebookgratuit #kindle #noel",
+      "media": [
+        "media/2026-12-11-teaser-fr.mp4"
+      ],
+      "scheduledAt": "2026-12-11T19:00:00Z",
+      "status": "planned",
+      "createdAt": "2026-12-09T03:35:49.928011Z"
+    },
+    {
+      "id": "teaser-fr-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Mardi, il va se passer quelque chose de rare. 🦋✨\nPendant 5 jours seulement.\n\nActive les notifications pour ne pas le rater 🔔\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livregratuit #auteur",
+      "media": [
+        "media/2026-12-11-teaser-fr.mp4"
+      ],
+      "scheduledAt": "2026-12-11T19:00:00Z",
+      "status": "planned",
+      "createdAt": "2026-12-09T03:35:49.928011Z"
+    },
+    {
+      "id": "teaser-en-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "Tuesday, something rare is about to happen. 🦋✨\nFor 5 days only.\n\nTurn on notifications so you don’t miss it 🔔\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #manifestation #selfgrowth #personaldevelopment #vibration #spirituality #abundance #mindset #booktok #bookstagram #selfhelpbooks #mustread #author #indieauthor #selfpublishing #writersofinstagram #freebook #kindle #freeebook #christmas",
+      "media": [
+        "media/2026-12-11-teaser-en.mp4"
+      ],
+      "scheduledAt": "2026-12-11T20:00:00Z",
+      "status": "planned",
+      "createdAt": "2026-12-09T03:35:49.928011Z"
+    },
+    {
+      "id": "teaser-en-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "Tuesday, something rare is about to happen. 🦋✨\nFor 5 days only.\n\nTurn on notifications so you don’t miss it 🔔\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selfhelpbooks #booktok #freebook #author",
+      "media": [
+        "media/2026-12-11-teaser-en.mp4"
+      ],
+      "scheduledAt": "2026-12-11T20:00:00Z",
+      "status": "planned",
+      "createdAt": "2026-12-09T03:35:49.928011Z"
+    },
+    {
+      "id": "annonce-fr-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "C’est officiel ! 🎄✨\nDu 15 au 19 décembre, « La Loi du Rayonnement » est GRATUIT en ebook Kindle, sur tous les Amazon.\n\nMon cadeau de Noël pour toi : 5 jours, pas un de plus. 🎁\n👉 Lien en bio\n\nTu connais quelqu’un qui court après tout sans jamais rien attraper ? Partage-lui ❤️\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #vibration #manifestation #spiritualite #abondance #confianceensoi #bookstagram #booktok #livre #lecture #livrefrancais #auteur #ecrivain #auteurfrancais #autoedition #auteurindependant #ebookgratuit #kindle #noel",
+      "media": [
+        "media/2026-12-13-annonce-fr.mp4"
+      ],
+      "scheduledAt": "2026-12-13T18:00:00Z",
+      "status": "planned",
+      "createdAt": "2026-12-09T03:35:49.928011Z"
+    },
+    {
+      "id": "annonce-fr-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "C’est officiel ! 🎄✨\nDu 15 au 19 décembre, « La Loi du Rayonnement » est GRATUIT en ebook Kindle, sur tous les Amazon.\n\nMon cadeau de Noël pour toi : 5 jours, pas un de plus. 🎁\n👉 Lien en bio\n\nTu connais quelqu’un qui court après tout sans jamais rien attraper ? Partage-lui ❤️\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livregratuit #auteur",
+      "media": [
+        "media/2026-12-13-annonce-fr.mp4"
+      ],
+      "scheduledAt": "2026-12-13T18:00:00Z",
+      "status": "planned",
+      "createdAt": "2026-12-09T03:35:49.928011Z"
+    },
+    {
+      "id": "annonce-en-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "It’s official! 🎄✨\nFrom December 15 to 19, “The Law of Radiance” is FREE as a Kindle ebook, on every Amazon store.\n\nMy Christmas gift to you: 5 days, not one more. 🎁\n👉 Link in bio\n\nKnow someone who keeps chasing everything and never catches anything? Share this with them ❤️\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #manifestation #selfgrowth #personaldevelopment #vibration #spirituality #abundance #mindset #booktok #bookstagram #selfhelpbooks #mustread #author #indieauthor #selfpublishing #writersofinstagram #freebook #kindle #freeebook #christmas",
+      "media": [
+        "media/2026-12-13-annonce-en.mp4"
+      ],
+      "scheduledAt": "2026-12-13T20:00:00Z",
+      "status": "planned",
+      "createdAt": "2026-12-09T03:35:49.928011Z"
+    },
+    {
+      "id": "annonce-en-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "It’s official! 🎄✨\nFrom December 15 to 19, “The Law of Radiance” is FREE as a Kindle ebook, on every Amazon store.\n\nMy Christmas gift to you: 5 days, not one more. 🎁\n👉 Link in bio\n\nKnow someone who keeps chasing everything and never catches anything? Share this with them ❤️\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selfhelpbooks #booktok #freebook #author",
+      "media": [
+        "media/2026-12-13-annonce-en.mp4"
+      ],
+      "scheduledAt": "2026-12-13T20:00:00Z",
+      "status": "planned",
+      "createdAt": "2026-12-09T03:35:49.928011Z"
+    },
+    {
+      "id": "veille-fr-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Demain. 🔥\nGratuit pendant 5 jours.\n\nCe que tu poursuis te fuit… et ce livre t’explique pourquoi.\n\n🎁 Du 15 au 19 décembre : l’ebook Kindle offert sur Amazon\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #vibration #manifestation #spiritualite #abondance #confianceensoi #bookstagram #booktok #livre #lecture #livrefrancais #auteur #ecrivain #auteurfrancais #autoedition #auteurindependant #ebookgratuit #kindle #noel",
+      "media": [
+        "media/2026-12-14-veille-fr.mp4"
+      ],
+      "scheduledAt": "2026-12-14T19:30:00Z",
+      "status": "planned",
+      "createdAt": "2026-12-09T03:35:49.928011Z"
+    },
+    {
+      "id": "veille-fr-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Demain. 🔥\nGratuit pendant 5 jours.\n\nCe que tu poursuis te fuit… et ce livre t’explique pourquoi.\n\n🎁 Du 15 au 19 décembre : l’ebook Kindle offert sur Amazon\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livregratuit #auteur",
+      "media": [
+        "media/2026-12-14-veille-fr.mp4"
+      ],
+      "scheduledAt": "2026-12-14T19:30:00Z",
+      "status": "planned",
+      "createdAt": "2026-12-09T03:35:49.928011Z"
+    },
+    {
+      "id": "veille-en-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "Tomorrow. 🔥\nFree for 5 days.\n\nWhat you chase runs away… and this book explains why.\n\n🎁 December 15–19: the Kindle ebook is free on Amazon\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #manifestation #selfgrowth #personaldevelopment #vibration #spirituality #abundance #mindset #booktok #bookstagram #selfhelpbooks #mustread #author #indieauthor #selfpublishing #writersofinstagram #freebook #kindle #freeebook #christmas",
+      "media": [
+        "media/2026-12-14-veille-en.mp4"
+      ],
+      "scheduledAt": "2026-12-14T20:30:00Z",
+      "status": "planned",
+      "createdAt": "2026-12-09T03:35:49.928011Z"
+    },
+    {
+      "id": "veille-en-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "Tomorrow. 🔥\nFree for 5 days.\n\nWhat you chase runs away… and this book explains why.\n\n🎁 December 15–19: the Kindle ebook is free on Amazon\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selfhelpbooks #booktok #freebook #author",
+      "media": [
+        "media/2026-12-14-veille-en.mp4"
+      ],
+      "scheduledAt": "2026-12-14T20:30:00Z",
+      "status": "planned",
+      "createdAt": "2026-12-09T03:35:49.928011Z"
     }
   ]
 }
