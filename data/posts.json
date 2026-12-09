@@ -189,8 +189,10 @@
         "media/2026-12-09-sourd-en.mp4"
       ],
       "scheduledAt": "2026-12-09T17:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:28.228Z"
+      "status": "published",
+      "createdAt": "2026-12-08T02:39:28.228Z",
+      "publishedAt": "2026-12-09T17:02:28.000Z",
+      "igMediaId": "17921517138540771"
     },
     {
       "id": "sourd-en-tt",
