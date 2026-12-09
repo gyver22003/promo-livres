@@ -1,0 +1,30 @@
+name: Statistiques Instagram
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lire les vues des derniers posts (ne publie rien)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          node -e '
+            const t = process.env.IG_TOKEN, id = process.env.IG_USER_ID;
+            const host = t.startsWith("EAA") ? "https://graph.facebook.com/v25.0" : "https://graph.instagram.com/v25.0";
+            const get = (p) => fetch(host + p + (p.includes("?") ? "&" : "?") + "access_token=" + t).then(r => r.json());
+            (async () => {
+              const acc = await get("/" + id + "?fields=username,followers_count,media_count");
+              console.log("COMPTE", JSON.stringify(acc));
+              const m = await get("/" + id + "/media?fields=id,caption,timestamp,media_type,like_count,comments_count&limit=10");
+              for (const p of (m.data || [])) {
+                const ins = await get("/" + p.id + "/insights?metric=reach,views,saved,shares");
+                const vals = ins.error ? "ERREUR: " + ins.error.message : (ins.data || []).map(x => x.name + "=" + (x.values?.[0]?.value ?? x.total_value?.value)).join(" ");
+                console.log("POST", p.timestamp, p.media_type, "likes=" + p.like_count, "comms=" + p.comments_count, "|", vals, "|", (p.caption || "").split("\n")[0].slice(0, 50));
+              }
+              if (m.error) console.log("ERREUR media", m.error.message);
+            })();
+          '
