@@ -253,8 +253,11 @@
         "media/2026-12-09-entier-en.jpg"
       ],
       "scheduledAt": "2026-12-09T22:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:28.245Z"
+      "status": "published",
+      "createdAt": "2026-12-08T02:39:28.245Z",
+      "publishedAt": "2026-12-09T22:32:33.635Z",
+      "igMediaId": "17927403846540907",
+      "storyId": "18077782115758887"
     },
     {
       "id": "entier-en-tt",
