@@ -175,8 +175,9 @@
         "media/2026-12-09-sourd-fr.mp4"
       ],
       "scheduledAt": "2026-12-09T11:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:28.217Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:39:28.217Z",
+      "publishedAt": "2026-12-09T17:17:07Z"
     },
     {
       "id": "sourd-en-ig",
@@ -205,8 +206,9 @@
         "media/2026-12-09-sourd-en.mp4"
       ],
       "scheduledAt": "2026-12-09T17:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:28.228Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:39:28.228Z",
+      "publishedAt": "2026-12-09T17:17:07Z"
     },
     {
       "id": "entier-fr-ig",
@@ -233,8 +235,9 @@
         "media/2026-12-09-entier-fr.jpg"
       ],
       "scheduledAt": "2026-12-09T17:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:28.237Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:39:28.237Z",
+      "publishedAt": "2026-12-09T17:17:07Z"
     },
     {
       "id": "entier-en-ig",
