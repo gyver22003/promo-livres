@@ -235,9 +235,8 @@
         "media/2026-12-09-entier-fr.jpg"
       ],
       "scheduledAt": "2026-12-09T17:30:00.000Z",
-      "status": "done_manual",
-      "createdAt": "2026-12-08T02:39:28.237Z",
-      "publishedAt": "2026-12-09T17:17:07Z"
+      "status": "planned",
+      "createdAt": "2026-12-08T02:39:28.237Z"
     },
     {
       "id": "entier-en-ig",
