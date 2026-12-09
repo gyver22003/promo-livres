@@ -193,7 +193,8 @@
       "status": "published",
       "createdAt": "2026-12-08T02:39:28.228Z",
       "publishedAt": "2026-12-09T17:02:28.000Z",
-      "igMediaId": "17921517138540771"
+      "igMediaId": "17921517138540771",
+      "storyId": "18124689953066188"
     },
     {
       "id": "sourd-en-tt",
@@ -224,7 +225,8 @@
       "status": "published",
       "createdAt": "2026-12-08T02:39:28.237Z",
       "publishedAt": "2026-12-09T17:30:40.010Z",
-      "igMediaId": "17943003405405204"
+      "igMediaId": "17943003405405204",
+      "storyId": "18154671088554655"
     },
     {
       "id": "entier-fr-tt",
