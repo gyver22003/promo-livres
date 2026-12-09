@@ -93,6 +93,45 @@ async function publishInstagram(post) {
   return id;
 }
 
+// Story automatique : reprend le premier média du post (vidéo ou image) en story Instagram.
+async function publishStory(post) {
+  const first = (post.media || [])[0];
+  if (!first) throw new Error('Aucun média pour la story');
+  const url = mediaUrl(first);
+  await checkReachable(url);
+  const params = isVideo(first)
+    ? { media_type: 'STORIES', video_url: url }
+    : { media_type: 'STORIES', image_url: url };
+  const { id: creationId } = await ig('POST', `/${IG_USER_ID}/media`, params);
+  await waitReady(creationId);
+  const { id } = await ig('POST', `/${IG_USER_ID}/media_publish`, { creation_id: creationId });
+  return id;
+}
+
+// Stories des posts publiés depuis moins de 2 h qui n'en ont pas encore (2 essais max).
+async function doStories(data) {
+  const limit = Date.now() - 2 * 3600 * 1000;
+  const todo = data.posts.filter(
+    (p) => p.network === 'instagram' && p.status === 'published' && !p.storyId &&
+      (p.storyAttempts || 0) < 2 && p.publishedAt && Date.parse(p.publishedAt) >= limit &&
+      (p.media || []).length
+  );
+  let changed = false;
+  for (const post of todo) {
+    try {
+      post.storyId = await publishStory(post);
+      delete post.storyError;
+      console.log(`Story publiée : ${post.id} → ${post.storyId}`);
+    } catch (e) {
+      post.storyAttempts = (post.storyAttempts || 0) + 1;
+      post.storyError = String(e.message || e);
+      console.error(`Story en échec : ${post.id} — ${post.storyError}`);
+    }
+    changed = true;
+  }
+  return changed;
+}
+
 async function main() {
   const data = JSON.parse(await readFile(POSTS_FILE, 'utf8'));
   const now = Date.now();
@@ -100,8 +139,11 @@ async function main() {
     (p) => p.network === 'instagram' && p.status === 'planned' && Date.parse(p.scheduledAt) <= now
   );
   console.log(`${due.length} post(s) Instagram à publier.`);
-  if (!due.length) return;
   if (!TOKEN && !DRY_RUN) throw new Error('Secret IG_TOKEN manquant');
+  if (!due.length) {
+    if (!DRY_RUN && (await doStories(data))) await writeFile(POSTS_FILE, JSON.stringify(data, null, 2) + '\n');
+    return;
+  }
 
   for (const post of due) {
     try {
@@ -123,6 +165,7 @@ async function main() {
       console.error(`Échec : ${post.id} — ${post.error}`);
     }
   }
+  if (!DRY_RUN) await doStories(data);
   if (!DRY_RUN) await writeFile(POSTS_FILE, JSON.stringify(data, null, 2) + '\n');
 }
 
