@@ -245,7 +245,7 @@ function card(p) {
     ${thumb(p)}
     <div class="body">
       <div class="meta">
-        <span class="tag ${p.network === 'instagram' ? 'ig' : 'tt'}">${p.network === 'instagram' ? 'Instagram' : 'TikTok'}</span>
+        <span class="tag ${p.network === 'instagram' ? 'ig' : 'tt'}">${p.network === 'instagram' ? 'Instagram' : 'TikTok' + (p.account ? ' · ' + p.account : '')}</span>
         <span class="tag" style="color:${b.color}">${esc(b.title.split(' — ')[0])}</span>
         <span class="tag">${p.lang === 'en' ? 'US' : 'FR'}</span>
         ${statusTag(p)}
