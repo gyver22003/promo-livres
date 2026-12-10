@@ -348,8 +348,11 @@
         "media/2026-12-10-vide-fr.jpg"
       ],
       "scheduledAt": "2026-12-10T17:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:38.655Z"
+      "status": "published",
+      "createdAt": "2026-12-08T02:39:38.655Z",
+      "publishedAt": "2026-12-10T17:32:16.184Z",
+      "igMediaId": "18381678610242628",
+      "storyId": "18136741162702034"
     },
     {
       "id": "vide-fr-tt",
