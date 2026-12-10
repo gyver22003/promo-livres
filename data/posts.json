@@ -284,8 +284,11 @@
         "media/2026-12-10-pensee-fr.mp4"
       ],
       "scheduledAt": "2026-12-10T11:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:38.636Z"
+      "status": "published",
+      "createdAt": "2026-12-08T02:39:38.636Z",
+      "publishedAt": "2026-12-10T11:32:25.600Z",
+      "igMediaId": "18126400171983634",
+      "storyId": "18116282672350106"
     },
     {
       "id": "pensee-fr-tt",
