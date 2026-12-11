@@ -508,8 +508,11 @@
         "media/2026-12-11-roi-fr.jpg"
       ],
       "scheduledAt": "2026-12-11T17:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:49.288Z"
+      "status": "published",
+      "createdAt": "2026-12-08T02:39:49.288Z",
+      "publishedAt": "2026-12-11T17:34:23.111Z",
+      "igMediaId": "18226640446351364",
+      "storyId": "18103388558395016"
     },
     {
       "id": "roi-fr-tt",
