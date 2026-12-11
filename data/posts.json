@@ -646,8 +646,11 @@
         "media/2026-12-11-roi-en.jpg"
       ],
       "scheduledAt": "2026-12-11T22:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:49.297Z"
+      "status": "published",
+      "createdAt": "2026-12-08T02:39:49.297Z",
+      "publishedAt": "2026-12-11T22:31:01.017Z",
+      "igMediaId": "18137869951802052",
+      "storyId": "18105186440650704"
     },
     {
       "id": "roi-en-tt",
