@@ -410,8 +410,11 @@
         "media/2026-12-11-repulsif-fr.mp4"
       ],
       "scheduledAt": "2026-12-11T11:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:49.268Z"
+      "status": "published",
+      "createdAt": "2026-12-08T02:39:49.268Z",
+      "publishedAt": "2026-12-11T11:33:21.798Z",
+      "igMediaId": "18094793195285430",
+      "storyId": "17890272594503369"
     },
     {
       "id": "repulsif-fr-tt",
