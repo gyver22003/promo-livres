@@ -554,8 +554,11 @@
         "media/2026-12-11-teaser-fr.mp4"
       ],
       "scheduledAt": "2026-12-11T19:00:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z"
+      "status": "published",
+      "createdAt": "2026-12-09T03:35:49.928011Z",
+      "publishedAt": "2026-12-11T19:03:37.501Z",
+      "igMediaId": "17882149524566047",
+      "storyId": "18140100043680453"
     },
     {
       "id": "teaser-fr-tt",
