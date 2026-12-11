@@ -600,8 +600,11 @@
         "media/2026-12-11-teaser-en.mp4"
       ],
       "scheduledAt": "2026-12-11T20:00:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z"
+      "status": "published",
+      "createdAt": "2026-12-09T03:35:49.928011Z",
+      "publishedAt": "2026-12-11T20:01:10.545Z",
+      "igMediaId": "17938848291142113",
+      "storyId": "17880163935582008"
     },
     {
       "id": "teaser-en-tt",
