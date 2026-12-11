@@ -303,8 +303,9 @@
         "media/2026-12-10-pensee-fr.mp4"
       ],
       "scheduledAt": "2026-12-10T11:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:38.636Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:39:38.636Z",
+      "publishedAt": "2026-12-10T11:30:00.000Z"
     },
     {
       "id": "pensee-en-ig",
@@ -334,8 +335,9 @@
         "media/2026-12-10-pensee-en.mp4"
       ],
       "scheduledAt": "2026-12-10T17:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:38.646Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:39:38.646Z",
+      "publishedAt": "2026-12-10T17:00:00.000Z"
     },
     {
       "id": "vide-fr-ig",
@@ -365,8 +367,9 @@
         "media/2026-12-10-vide-fr.jpg"
       ],
       "scheduledAt": "2026-12-10T17:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:38.655Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:39:38.655Z",
+      "publishedAt": "2026-12-10T17:30:00.000Z"
     },
     {
       "id": "vide-en-ig",
@@ -396,8 +399,9 @@
         "media/2026-12-10-vide-en.jpg"
       ],
       "scheduledAt": "2026-12-10T22:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:38.664Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:39:38.664Z",
+      "publishedAt": "2026-12-10T22:30:00.000Z"
     },
     {
       "id": "repulsif-fr-ig",
@@ -473,8 +477,9 @@
         "media/2026-12-11-repulsif-en.mp4"
       ],
       "scheduledAt": "2026-12-11T17:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:49.279Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:39:49.279Z",
+      "publishedAt": "2026-12-11T17:00:00.000Z"
     },
     {
       "id": "repulsif-en-tt2",
@@ -487,9 +492,10 @@
         "media/2026-12-11-repulsif-en-c2.mp4"
       ],
       "scheduledAt": "2026-12-11T17:00:00.000Z",
-      "status": "planned",
+      "status": "done_manual",
       "createdAt": "2026-12-08T02:39:49.279Z",
-      "account": "compte 2"
+      "account": "compte 2",
+      "publishedAt": "2026-12-11T17:00:00.000Z"
     },
     {
       "id": "roi-fr-ig",
