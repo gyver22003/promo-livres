@@ -653,8 +653,11 @@
         "media/2026-12-12-couple-en.mp4"
       ],
       "scheduledAt": "2026-12-12T16:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:00.034Z"
+      "status": "published",
+      "createdAt": "2026-12-08T02:40:00.034Z",
+      "publishedAt": "2026-12-12T16:01:34.167Z",
+      "igMediaId": "18096719099700741",
+      "storyId": "18015275081990029"
     },
     {
       "id": "couple-en-tt",
