@@ -692,8 +692,11 @@
         "media/2026-12-12-couple-fr.mp4"
       ],
       "scheduledAt": "2026-12-12T10:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:00.024Z"
+      "status": "published",
+      "createdAt": "2026-12-08T02:40:00.024Z",
+      "publishedAt": "2026-12-12T10:02:10.298Z",
+      "igMediaId": "18080430896472235",
+      "storyId": "18206091790379245"
     },
     {
       "id": "couple-fr-tt",
