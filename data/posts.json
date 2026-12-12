@@ -431,23 +431,9 @@
         "media/2026-12-11-repulsif-fr.mp4"
       ],
       "scheduledAt": "2026-12-11T11:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:49.268Z"
-    },
-    {
-      "id": "repulsif-fr-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "fr",
-      "caption": "Plus tu veux quelque chose, plus ça t’échappe. Tu l’as remarqué ? 🧲\n\nCe n’est pas un hasard : le sentiment de besoin est le répulsif le plus puissant qui soit. Le manque se sent à des kilomètres.\n\nLa solution n’est pas de vouloir plus fort. C’est de vibrer autrement.\n\n📖 « La Loi du Rayonnement » — Renaud Girard\n👉 Disponible sur Amazon · lien en bio",
-      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livre #auteur",
-      "media": [
-        "media/2026-12-11-repulsif-fr-c2.mp4"
-      ],
-      "scheduledAt": "2026-12-11T11:30:00.000Z",
-      "status": "planned",
+      "status": "done_manual",
       "createdAt": "2026-12-08T02:39:49.268Z",
-      "account": "compte 2"
+      "publishedAt": "2026-12-11T11:30:00.000Z"
     },
     {
       "id": "repulsif-en-ig",
@@ -525,23 +511,9 @@
         "media/2026-12-11-roi-fr.jpg"
       ],
       "scheduledAt": "2026-12-11T17:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:49.288Z"
-    },
-    {
-      "id": "roi-fr-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "fr",
-      "caption": "Tu attires toujours le même genre de personne ? Ce n’est pas eux. C’est ton signal. 👑\n\nTu ne peux pas attirer quelqu’un de stable et « entier » si tu vibres le manque et la fracture.\nPour attirer un Roi, vibre comme une Reine. Pour attirer une Reine, vibre comme un Roi.\n\n📖 « La Loi du Rayonnement » — Renaud Girard\n👉 Disponible sur Amazon · lien en bio",
-      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livre #auteur",
-      "media": [
-        "media/2026-12-11-roi-fr-c2.mp4"
-      ],
-      "scheduledAt": "2026-12-11T17:30:00.000Z",
-      "status": "planned",
+      "status": "done_manual",
       "createdAt": "2026-12-08T02:39:49.288Z",
-      "account": "compte 2"
+      "publishedAt": "2026-12-11T17:30:00.000Z"
     },
     {
       "id": "teaser-fr-ig",
@@ -571,23 +543,9 @@
         "media/2026-12-11-teaser-fr.mp4"
       ],
       "scheduledAt": "2026-12-11T19:00:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z"
-    },
-    {
-      "id": "teaser-fr-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "fr",
-      "caption": "Mardi, il va se passer quelque chose de rare. 🦋✨\nPendant 5 jours seulement.\n\nActive les notifications pour ne pas le rater 🔔\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
-      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livregratuit #auteur",
-      "media": [
-        "media/2026-12-11-teaser-fr-b.mp4"
-      ],
-      "scheduledAt": "2026-12-11T19:00:00Z",
-      "status": "planned",
+      "status": "done_manual",
       "createdAt": "2026-12-09T03:35:49.928011Z",
-      "account": "compte 2"
+      "publishedAt": "2026-12-11T19:00:00Z"
     },
     {
       "id": "teaser-en-ig",
@@ -617,23 +575,9 @@
         "media/2026-12-11-teaser-en.mp4"
       ],
       "scheduledAt": "2026-12-11T20:00:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z"
-    },
-    {
-      "id": "teaser-en-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "en",
-      "caption": "Tuesday, something rare is about to happen. 🦋✨\nFor 5 days only.\n\nTurn on notifications so you don’t miss it 🔔\n\n📖 “The Law of Radiance” — Renaud Girard",
-      "hashtags": "#lawofattraction #selfhelpbooks #booktok #freebook #author",
-      "media": [
-        "media/2026-12-11-teaser-en-b.mp4"
-      ],
-      "scheduledAt": "2026-12-11T20:00:00Z",
-      "status": "planned",
+      "status": "done_manual",
       "createdAt": "2026-12-09T03:35:49.928011Z",
-      "account": "compte 2"
+      "publishedAt": "2026-12-11T20:00:00Z"
     },
     {
       "id": "roi-en-ig",
@@ -663,23 +607,9 @@
         "media/2026-12-11-roi-en.jpg"
       ],
       "scheduledAt": "2026-12-11T22:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:39:49.297Z"
-    },
-    {
-      "id": "roi-en-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "en",
-      "caption": "Always attracting the same kind of person? It’s not them. It’s your signal. 👑\n\nYou cannot attract a stable, “whole” person if you vibrate lack and brokenness.\nTo attract a King, vibrate like a Queen. To attract a Queen, vibrate like a King.\n\n📖 “The Law of Radiance” — Renaud Girard\n👉 Available on Amazon · link in bio",
-      "hashtags": "#lawofattraction #selfhelpbooks #booktok #bookrecommendations #author",
-      "media": [
-        "media/2026-12-11-roi-en-c2.mp4"
-      ],
-      "scheduledAt": "2026-12-11T22:30:00.000Z",
-      "status": "planned",
+      "status": "done_manual",
       "createdAt": "2026-12-08T02:39:49.297Z",
-      "account": "compte 2"
+      "publishedAt": "2026-12-11T22:30:00.000Z"
     },
     {
       "id": "couple-fr-ig",
@@ -713,21 +643,6 @@
       "createdAt": "2026-12-08T02:40:00.024Z"
     },
     {
-      "id": "couple-fr-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "fr",
-      "caption": "Le paradoxe ultime de l’amour. ❤️‍🔥\n\nC’est au moment où tu n’as plus besoin d’un couple que tu deviens capable de vivre le meilleur couple.\nTant que tu cherches quelqu’un pour te remplir, tu attires quelqu’un qui te videra.\n\n📖 « La Loi du Rayonnement » — Renaud Girard\n👉 Disponible sur Amazon · lien en bio",
-      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livre #auteur",
-      "media": [
-        "media/2026-12-12-couple-fr-c2.mp4"
-      ],
-      "scheduledAt": "2026-12-12T10:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:00.024Z",
-      "account": "compte 2"
-    },
-    {
       "id": "couple-en-ig",
       "network": "instagram",
       "book": "rayonnement",
@@ -754,21 +669,6 @@
       "scheduledAt": "2026-12-12T16:00:00.000Z",
       "status": "planned",
       "createdAt": "2026-12-08T02:40:00.034Z"
-    },
-    {
-      "id": "couple-en-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "en",
-      "caption": "The ultimate paradox of love. ❤️‍🔥\n\nIt is precisely when you no longer need a partner that you become capable of experiencing the best partnership.\nAs long as you look for someone to fill you, you’ll attract someone who drains you.\n\n📖 “The Law of Radiance” — Renaud Girard\n👉 Available on Amazon · link in bio",
-      "hashtags": "#lawofattraction #selfhelpbooks #booktok #bookrecommendations #author",
-      "media": [
-        "media/2026-12-12-couple-en-c2.mp4"
-      ],
-      "scheduledAt": "2026-12-12T16:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:00.034Z",
-      "account": "compte 2"
     },
     {
       "id": "nevrose-fr-ig",
@@ -799,21 +699,6 @@
       "createdAt": "2026-12-08T02:40:00.044Z"
     },
     {
-      "id": "nevrose-fr-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "fr",
-      "caption": "Ça pique, mais c’est la vérité. 🪞\n\nUn « sauveur » attire une « victime ». Un insécure attire quelqu’un qui nourrit son insécurité.\nTu n’attires pas ce que tu veux. Tu attires ce que tu es.\n\nTu veux changer de partenaires ? Change de niveau.\n\n📖 « La Loi du Rayonnement » — Renaud Girard\n👉 Disponible sur Amazon · lien en bio",
-      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livre #auteur",
-      "media": [
-        "media/2026-12-13-nevrose-fr-c2.mp4"
-      ],
-      "scheduledAt": "2026-12-13T10:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:00.044Z",
-      "account": "compte 2"
-    },
-    {
       "id": "nevrose-en-ig",
       "network": "instagram",
       "book": "rayonnement",
@@ -840,21 +725,6 @@
       "scheduledAt": "2026-12-13T16:00:00.000Z",
       "status": "planned",
       "createdAt": "2026-12-08T02:40:00.052Z"
-    },
-    {
-      "id": "nevrose-en-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "en",
-      "caption": "It stings, but it’s the truth. 🪞\n\nA “savior” attracts a “victim.” Insecurity attracts someone who feeds it.\nYou don’t attract what you want. You attract what you are.\n\nWant different partners? Change your level.\n\n📖 “The Law of Radiance” — Renaud Girard\n👉 Available on Amazon · link in bio",
-      "hashtags": "#lawofattraction #selfhelpbooks #booktok #bookrecommendations #author",
-      "media": [
-        "media/2026-12-13-nevrose-en-c2.mp4"
-      ],
-      "scheduledAt": "2026-12-13T16:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:00.052Z",
-      "account": "compte 2"
     },
     {
       "id": "annonce-fr-ig",
@@ -885,21 +755,6 @@
       "createdAt": "2026-12-09T03:35:49.928011Z"
     },
     {
-      "id": "annonce-fr-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "fr",
-      "caption": "C’est officiel ! 🎄✨\nDu 15 au 19 décembre, « La Loi du Rayonnement » est GRATUIT en ebook Kindle, sur tous les Amazon.\n\nMon cadeau de Noël pour toi : 5 jours, pas un de plus. 🎁\n👉 Lien en bio\n\nTu connais quelqu’un qui court après tout sans jamais rien attraper ? Partage-lui ❤️\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
-      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livregratuit #auteur",
-      "media": [
-        "media/2026-12-13-annonce-fr-b.mp4"
-      ],
-      "scheduledAt": "2026-12-13T18:00:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z",
-      "account": "compte 2"
-    },
-    {
       "id": "annonce-en-ig",
       "network": "instagram",
       "book": "rayonnement",
@@ -926,21 +781,6 @@
       "scheduledAt": "2026-12-13T20:00:00Z",
       "status": "planned",
       "createdAt": "2026-12-09T03:35:49.928011Z"
-    },
-    {
-      "id": "annonce-en-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "en",
-      "caption": "It’s official! 🎄✨\nFrom December 15 to 19, “The Law of Radiance” is FREE as a Kindle ebook, on every Amazon store.\n\nMy Christmas gift to you: 5 days, not one more. 🎁\n👉 Link in bio\n\nKnow someone who keeps chasing everything and never catches anything? Share this with them ❤️\n\n📖 “The Law of Radiance” — Renaud Girard",
-      "hashtags": "#lawofattraction #selfhelpbooks #booktok #freebook #author",
-      "media": [
-        "media/2026-12-13-annonce-en-b.mp4"
-      ],
-      "scheduledAt": "2026-12-13T20:00:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z",
-      "account": "compte 2"
     },
     {
       "id": "miroir-fr-ig",
@@ -971,21 +811,6 @@
       "createdAt": "2026-12-08T02:40:12.506Z"
     },
     {
-      "id": "miroir-fr-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "fr",
-      "caption": "Tu changes de travail, de ville, de partenaire… et tu retombes dans les mêmes situations ? 🔁\n\nTa vie extérieure est le miroir exact de ton état intérieur. Tu es une station radio qui émet 24 h/24.\nChange ton émission (ce que tu es), tu changes obligatoirement ta réception (ce que tu as).\n\n📖 « La Loi du Rayonnement » — Renaud Girard\n👉 Disponible sur Amazon · lien en bio",
-      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livre #auteur",
-      "media": [
-        "media/2026-12-14-miroir-fr-c2.mp4"
-      ],
-      "scheduledAt": "2026-12-14T11:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:12.506Z",
-      "account": "compte 2"
-    },
-    {
       "id": "miroir-en-ig",
       "network": "instagram",
       "book": "rayonnement",
@@ -1012,21 +837,6 @@
       "scheduledAt": "2026-12-14T17:00:00.000Z",
       "status": "planned",
       "createdAt": "2026-12-08T02:40:12.517Z"
-    },
-    {
-      "id": "miroir-en-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "en",
-      "caption": "New job, new city, new partner… and the same situations keep coming back? 🔁\n\nYour external life is the exact mirror of your inner state. You are a radio station transmitting 24/7.\nChange your transmission (who you are), and what comes back to you changes too.\n\n📖 “The Law of Radiance” — Renaud Girard\n👉 Available on Amazon · link in bio",
-      "hashtags": "#lawofattraction #selfhelpbooks #booktok #bookrecommendations #author",
-      "media": [
-        "media/2026-12-14-miroir-en-c2.mp4"
-      ],
-      "scheduledAt": "2026-12-14T17:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:12.517Z",
-      "account": "compte 2"
     },
     {
       "id": "jardin-fr-ig",
@@ -1057,21 +867,6 @@
       "createdAt": "2026-12-08T02:40:12.526Z"
     },
     {
-      "id": "jardin-fr-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "fr",
-      "caption": "Une seule phrase résume tout le livre. 🦋🌿\n\nPose ce filet ridicule. Arrête de courir.\nCultive ton sol, plante des fleurs rares… et les papillons viendront d’eux-mêmes.\n\nC’est ça, la Loi du Rayonnement.\n\n📖 « La Loi du Rayonnement » — Renaud Girard\n👉 Disponible sur Amazon · lien en bio",
-      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livre #auteur",
-      "media": [
-        "media/2026-12-14-jardin-fr-c2.mp4"
-      ],
-      "scheduledAt": "2026-12-14T17:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:12.526Z",
-      "account": "compte 2"
-    },
-    {
       "id": "veille-fr-ig",
       "network": "instagram",
       "book": "rayonnement",
@@ -1098,21 +893,6 @@
       "scheduledAt": "2026-12-14T19:30:00Z",
       "status": "planned",
       "createdAt": "2026-12-09T03:35:49.928011Z"
-    },
-    {
-      "id": "veille-fr-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "fr",
-      "caption": "Demain. 🔥\nGratuit pendant 5 jours.\n\nCe que tu poursuis te fuit… et ce livre t’explique pourquoi.\n\n🎁 Du 15 au 19 décembre : l’ebook Kindle offert sur Amazon\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
-      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livregratuit #auteur",
-      "media": [
-        "media/2026-12-14-veille-fr-b.mp4"
-      ],
-      "scheduledAt": "2026-12-14T19:30:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z",
-      "account": "compte 2"
     },
     {
       "id": "veille-en-ig",
@@ -1143,21 +923,6 @@
       "createdAt": "2026-12-09T03:35:49.928011Z"
     },
     {
-      "id": "veille-en-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "en",
-      "caption": "Tomorrow. 🔥\nFree for 5 days.\n\nWhat you chase runs away… and this book explains why.\n\n🎁 December 15–19: the Kindle ebook is free on Amazon\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
-      "hashtags": "#lawofattraction #selfhelpbooks #booktok #freebook #author",
-      "media": [
-        "media/2026-12-14-veille-en-b.mp4"
-      ],
-      "scheduledAt": "2026-12-14T20:30:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z",
-      "account": "compte 2"
-    },
-    {
       "id": "jardin-en-ig",
       "network": "instagram",
       "book": "rayonnement",
@@ -1184,21 +949,6 @@
       "scheduledAt": "2026-12-14T22:30:00.000Z",
       "status": "planned",
       "createdAt": "2026-12-08T02:40:12.535Z"
-    },
-    {
-      "id": "jardin-en-tt2",
-      "network": "tiktok",
-      "book": "rayonnement",
-      "lang": "en",
-      "caption": "One sentence sums up the whole book. 🦋🌿\n\nPut down that ridiculous net. Stop running.\nTill your soil, plant rare flowers… and the butterflies will come on their own.\n\nThat’s the Law of Radiance.\n\n📖 “The Law of Radiance” — Renaud Girard\n👉 Available on Amazon · link in bio",
-      "hashtags": "#lawofattraction #selfhelpbooks #booktok #bookrecommendations #author",
-      "media": [
-        "media/2026-12-14-jardin-en-c2.mp4"
-      ],
-      "scheduledAt": "2026-12-14T22:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:12.535Z",
-      "account": "compte 2"
     }
   ]
 }
