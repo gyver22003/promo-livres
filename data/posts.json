@@ -684,8 +684,11 @@
         "media/2026-12-13-nevrose-fr.jpg"
       ],
       "scheduledAt": "2026-12-13T10:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:00.044Z"
+      "status": "published",
+      "createdAt": "2026-12-08T02:40:00.044Z",
+      "publishedAt": "2026-12-13T10:00:49.993Z",
+      "igMediaId": "18085549394741336",
+      "storyId": "18099126002168595"
     },
     {
       "id": "nevrose-fr-tt",
