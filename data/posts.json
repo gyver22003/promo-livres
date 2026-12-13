@@ -777,8 +777,11 @@
         "media/2026-12-13-annonce-en.mp4"
       ],
       "scheduledAt": "2026-12-13T20:00:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z"
+      "status": "published",
+      "createdAt": "2026-12-09T03:35:49.928011Z",
+      "publishedAt": "2026-12-13T20:04:04.767Z",
+      "igMediaId": "18188203768430210",
+      "storyId": "18122208395044640"
     },
     {
       "id": "annonce-en-tt",
