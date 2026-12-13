@@ -746,8 +746,11 @@
         "media/2026-12-13-annonce-fr.mp4"
       ],
       "scheduledAt": "2026-12-13T18:00:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z"
+      "status": "published",
+      "createdAt": "2026-12-09T03:35:49.928011Z",
+      "publishedAt": "2026-12-13T18:02:03.040Z",
+      "igMediaId": "18661909564029779",
+      "storyId": "18065242295554994"
     },
     {
       "id": "annonce-fr-tt",
