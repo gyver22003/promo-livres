@@ -814,8 +814,11 @@
         "media/2026-12-14-miroir-fr.mp4"
       ],
       "scheduledAt": "2026-12-14T11:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:12.506Z"
+      "status": "published",
+      "createdAt": "2026-12-08T02:40:12.506Z",
+      "publishedAt": "2026-12-14T11:31:43.192Z",
+      "igMediaId": "18149034826595524",
+      "storyId": "18129039136902272"
     },
     {
       "id": "miroir-fr-tt",
