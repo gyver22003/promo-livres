@@ -639,8 +639,9 @@
         "media/2026-12-12-couple-fr.mp4"
       ],
       "scheduledAt": "2026-12-12T10:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:00.024Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:40:00.024Z",
+      "publishedAt": "2026-12-12T10:00:00.000Z"
     },
     {
       "id": "couple-en-ig",
@@ -670,8 +671,9 @@
         "media/2026-12-12-couple-en.mp4"
       ],
       "scheduledAt": "2026-12-12T16:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:00.034Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:40:00.034Z",
+      "publishedAt": "2026-12-12T16:00:00.000Z"
     },
     {
       "id": "nevrose-fr-ig",
@@ -701,8 +703,9 @@
         "media/2026-12-13-nevrose-fr.jpg"
       ],
       "scheduledAt": "2026-12-13T10:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:00.044Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:40:00.044Z",
+      "publishedAt": "2026-12-13T10:00:00.000Z"
     },
     {
       "id": "nevrose-en-ig",
@@ -732,8 +735,9 @@
         "media/2026-12-13-nevrose-en.jpg"
       ],
       "scheduledAt": "2026-12-13T16:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:00.052Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:40:00.052Z",
+      "publishedAt": "2026-12-13T16:00:00.000Z"
     },
     {
       "id": "annonce-fr-ig",
@@ -763,8 +767,9 @@
         "media/2026-12-13-annonce-fr.mp4"
       ],
       "scheduledAt": "2026-12-13T18:00:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-09T03:35:49.928011Z",
+      "publishedAt": "2026-12-13T18:00:00Z"
     },
     {
       "id": "annonce-en-ig",
@@ -794,8 +799,9 @@
         "media/2026-12-13-annonce-en.mp4"
       ],
       "scheduledAt": "2026-12-13T20:00:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-09T03:35:49.928011Z",
+      "publishedAt": "2026-12-13T20:00:00Z"
     },
     {
       "id": "miroir-fr-ig",
