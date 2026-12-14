@@ -907,8 +907,11 @@
         "media/2026-12-14-veille-fr.mp4"
       ],
       "scheduledAt": "2026-12-14T19:30:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z"
+      "status": "published",
+      "createdAt": "2026-12-09T03:35:49.928011Z",
+      "publishedAt": "2026-12-14T19:33:32.179Z",
+      "igMediaId": "18045309995645415",
+      "storyId": "18095714072702076"
     },
     {
       "id": "veille-fr-tt",
