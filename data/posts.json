@@ -969,8 +969,11 @@
         "media/2026-12-14-jardin-en.jpg"
       ],
       "scheduledAt": "2026-12-14T22:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:12.535Z"
+      "status": "published",
+      "createdAt": "2026-12-08T02:40:12.535Z",
+      "publishedAt": "2026-12-14T22:32:40.650Z",
+      "igMediaId": "17928725079447151",
+      "storyId": "18655660966011870"
     },
     {
       "id": "jardin-en-tt",
