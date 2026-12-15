@@ -1093,7 +1093,10 @@
         "media/2026-12-15-promo-livre-en.mp4"
       ],
       "scheduledAt": "2026-12-15T22:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-15T22:31:12.037Z",
+      "igMediaId": "18658319701039064",
+      "storyId": "17921053101540556"
     },
     {
       "id": "promo-livre-15-en-tt",
