@@ -1006,7 +1006,10 @@
         "media/2026-12-15-promo-cadeau-fr.mp4"
       ],
       "scheduledAt": "2026-12-15T11:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-15T11:31:19.751Z",
+      "igMediaId": "18115802135241818",
+      "storyId": "18113279963288308"
     },
     {
       "id": "promo-cadeau-15-fr-tt",
