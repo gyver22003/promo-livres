@@ -831,8 +831,9 @@
         "media/2026-12-14-miroir-fr.mp4"
       ],
       "scheduledAt": "2026-12-14T11:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:12.506Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:40:12.506Z",
+      "publishedAt": "2026-12-14T11:30:00.000Z"
     },
     {
       "id": "miroir-en-ig",
@@ -862,8 +863,9 @@
         "media/2026-12-14-miroir-en.mp4"
       ],
       "scheduledAt": "2026-12-14T17:00:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:12.517Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:40:12.517Z",
+      "publishedAt": "2026-12-14T17:00:00.000Z"
     },
     {
       "id": "jardin-fr-ig",
@@ -893,8 +895,9 @@
         "media/2026-12-14-jardin-fr.jpg"
       ],
       "scheduledAt": "2026-12-14T17:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:12.526Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:40:12.526Z",
+      "publishedAt": "2026-12-14T17:30:00.000Z"
     },
     {
       "id": "veille-fr-ig",
@@ -924,8 +927,9 @@
         "media/2026-12-14-veille-fr.mp4"
       ],
       "scheduledAt": "2026-12-14T19:30:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-09T03:35:49.928011Z",
+      "publishedAt": "2026-12-14T19:30:00Z"
     },
     {
       "id": "veille-en-ig",
@@ -955,8 +959,9 @@
         "media/2026-12-14-veille-en.mp4"
       ],
       "scheduledAt": "2026-12-14T20:30:00Z",
-      "status": "planned",
-      "createdAt": "2026-12-09T03:35:49.928011Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-09T03:35:49.928011Z",
+      "publishedAt": "2026-12-14T20:30:00Z"
     },
     {
       "id": "jardin-en-ig",
@@ -986,8 +991,9 @@
         "media/2026-12-14-jardin-en.jpg"
       ],
       "scheduledAt": "2026-12-14T22:30:00.000Z",
-      "status": "planned",
-      "createdAt": "2026-12-08T02:40:12.535Z"
+      "status": "done_manual",
+      "createdAt": "2026-12-08T02:40:12.535Z",
+      "publishedAt": "2026-12-14T22:30:00.000Z"
     },
     {
       "id": "promo-cadeau-15-fr-ig",
