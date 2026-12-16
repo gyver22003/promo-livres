@@ -1184,7 +1184,10 @@
         "media/2026-12-16-promo-jardin-fr.mp4"
       ],
       "scheduledAt": "2026-12-16T17:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-16T17:32:25.719Z",
+      "igMediaId": "17893446474475871",
+      "storyId": "18657630979046742"
     },
     {
       "id": "promo-jardin-16-fr-tt",
