@@ -1126,7 +1126,10 @@
         "media/2026-12-16-promo-main-fr.mp4"
       ],
       "scheduledAt": "2026-12-16T11:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-16T11:34:42.769Z",
+      "igMediaId": "17910042252655896",
+      "storyId": "17877604590639966"
     },
     {
       "id": "promo-main-16-fr-tt",
