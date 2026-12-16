@@ -1022,7 +1022,8 @@
         "media/2026-12-15-promo-cadeau-fr.mp4"
       ],
       "scheduledAt": "2026-12-15T11:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-15T11:30:00Z"
     },
     {
       "id": "promo-cadeau-15-en-ig",
@@ -1051,7 +1052,8 @@
         "media/2026-12-15-promo-cadeau-en.mp4"
       ],
       "scheduledAt": "2026-12-15T17:00:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-15T17:00:00Z"
     },
     {
       "id": "promo-livre-15-fr-ig",
@@ -1080,7 +1082,8 @@
         "media/2026-12-15-promo-livre-fr.mp4"
       ],
       "scheduledAt": "2026-12-15T17:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-15T17:30:00Z"
     },
     {
       "id": "promo-livre-15-en-ig",
@@ -1109,7 +1112,8 @@
         "media/2026-12-15-promo-livre-en.mp4"
       ],
       "scheduledAt": "2026-12-15T22:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-15T22:30:00Z"
     },
     {
       "id": "promo-main-16-fr-ig",
