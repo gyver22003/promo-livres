@@ -1213,7 +1213,10 @@
         "media/2026-12-16-promo-jardin-en.mp4"
       ],
       "scheduledAt": "2026-12-16T22:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-16T22:34:42.546Z",
+      "igMediaId": "17920481190510650",
+      "storyId": "18135479587873276"
     },
     {
       "id": "promo-jardin-16-en-tt",
