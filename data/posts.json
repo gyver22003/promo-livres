@@ -1242,7 +1242,10 @@
         "media/2026-12-17-promo-personne-fr.mp4"
       ],
       "scheduledAt": "2026-12-17T11:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-17T11:31:11.140Z",
+      "igMediaId": "18114663632192096",
+      "storyId": "18105467477542687"
     },
     {
       "id": "promo-personne-17-fr-tt",
