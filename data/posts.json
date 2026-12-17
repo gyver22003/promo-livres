@@ -1304,7 +1304,10 @@
         "media/2026-12-17-promo-ondes-fr.mp4"
       ],
       "scheduledAt": "2026-12-17T17:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-17T17:31:21.332Z",
+      "igMediaId": "18176881618462237",
+      "storyId": "18053362640819178"
     },
     {
       "id": "promo-ondes-17-fr-tt",
