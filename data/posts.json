@@ -1262,7 +1262,8 @@
         "media/2026-12-17-promo-personne-fr.mp4"
       ],
       "scheduledAt": "2026-12-17T11:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-17T11:30:00Z"
     },
     {
       "id": "promo-personne-17-en-ig",
@@ -1291,7 +1292,8 @@
         "media/2026-12-17-promo-personne-en.mp4"
       ],
       "scheduledAt": "2026-12-17T17:00:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-17T17:00:00Z"
     },
     {
       "id": "promo-ondes-17-fr-ig",
@@ -1320,7 +1322,8 @@
         "media/2026-12-17-promo-ondes-fr.mp4"
       ],
       "scheduledAt": "2026-12-17T17:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-17T17:30:00Z"
     },
     {
       "id": "promo-ondes-17-en-ig",
@@ -1349,7 +1352,8 @@
         "media/2026-12-17-promo-ondes-en.mp4"
       ],
       "scheduledAt": "2026-12-17T22:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-17T22:30:00Z"
     },
     {
       "id": "promo-sablier-18-fr-ig",
