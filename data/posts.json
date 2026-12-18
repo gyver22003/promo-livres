@@ -1453,7 +1453,10 @@
         "media/2026-12-18-promo-livre-en.mp4"
       ],
       "scheduledAt": "2026-12-18T22:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-18T22:33:55.620Z",
+      "igMediaId": "17930592984202336",
+      "storyId": "17961620037321577"
     },
     {
       "id": "promo-livre-18-en-tt",
