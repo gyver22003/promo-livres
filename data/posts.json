@@ -1511,7 +1511,10 @@
         "media/2026-12-19-promo-sablier-en.mp4"
       ],
       "scheduledAt": "2026-12-19T16:00:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-19T16:03:54.419Z",
+      "igMediaId": "17922301989537465",
+      "storyId": "18451612477132910"
     },
     {
       "id": "promo-sablier-19-en-tt",
