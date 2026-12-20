@@ -1594,6 +1594,734 @@
       "scheduledAt": "2026-12-20T16:00:00Z",
       "status": "done_manual",
       "publishedAt": "2026-12-20T16:00:00Z"
+    },
+    {
+      "id": "s52-l1-fr-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Le phare ne court pas après les bateaux. 🌅\nIl éclaire. Et ils trouvent leur chemin jusqu’à lui.\n\nArrête de poursuivre. Commence à rayonner.\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #vibration #bienetre #spiritualite #paixinterieure #confianceensoi #bookstagram #booktok #livre #lecture #livrefrancais #auteur #ecrivain #auteurfrancais #autoedition #auteurindependant #citation #inspiration #kindle",
+      "media": [
+        "media/2026-12-21-rayonnement-L1-fr-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-21T11:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l1-fr-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Le phare ne court pas après les bateaux. 🌅\nIl éclaire. Et ils trouvent leur chemin jusqu’à lui.\n\nArrête de poursuivre. Commence à rayonner.\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livre #auteur",
+      "media": [
+        "media/2026-12-21-rayonnement-L1-fr-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-21T11:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l1-en-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "A lighthouse doesn’t chase boats. 🌅\nIt shines. And they find their way to it.\n\nStop chasing. Start radiating.\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selflove #selfgrowth #personaldevelopment #vibration #spirituality #innerpeace #mindset #booktok #bookstagram #selfhelpbooks #mustread #author #indieauthor #selfpublishing #writersofinstagram #quotes #inspiration #kindle #bookrecommendations",
+      "media": [
+        "media/2026-12-21-rayonnement-L1-en-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-21T17:00:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l1-en-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "A lighthouse doesn’t chase boats. 🌅\nIt shines. And they find their way to it.\n\nStop chasing. Start radiating.\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selfhelpbooks #booktok #mustread #author",
+      "media": [
+        "media/2026-12-21-rayonnement-L1-en-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-21T17:00:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a1-fr-ig",
+      "network": "instagram",
+      "book": "anachronie",
+      "lang": "fr",
+      "caption": "Une pièce d’or de 1910. À l’état neuf. 🪙\nAucune pièce de cent seize ans ne devrait avoir cette tête-là.\n\nAlors d’où sort-elle ?\n🔔 Abonne-toi pour ne rien rater.\n\n📖 « Anachronie — Tome 1 : La Crue » — Renaud Girard\n📅 Sortie le 1er février 2027",
+      "hashtags": "#anachronie #roman #thriller #voyagedansletemps #casse #paris1910 #cruedeparis #livre #lecture #booktok #bookstagram #nouveauroman #auteurfrancais #autoedition #auteurindependant #sciencefiction #suspense #ecrivain #livrefrancais #bientotdisponible",
+      "media": [
+        "media/2026-12-21-anachronie-A1-fr-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-21T17:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a1-fr-tt",
+      "network": "tiktok",
+      "book": "anachronie",
+      "lang": "fr",
+      "caption": "Une pièce d’or de 1910. À l’état neuf. 🪙\nAucune pièce de cent seize ans ne devrait avoir cette tête-là.\n\nAlors d’où sort-elle ?\n🔔 Abonne-toi pour ne rien rater.\n\n📖 « Anachronie — Tome 1 : La Crue » — Renaud Girard\n📅 Sortie le 1er février 2027",
+      "hashtags": "#anachronie #booktok #thriller #voyagedansletemps #roman",
+      "media": [
+        "media/2026-12-21-anachronie-A1-fr-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-21T17:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a1-en-ig",
+      "network": "instagram",
+      "book": "anachronie",
+      "lang": "en",
+      "caption": "A gold coin from 1910. Mint condition. 🪙\nNo coin that old should look like this.\n\nSo where did it come from?\n🔔 Follow so you don’t miss a thing.\n\n📖 “Anachronie — Book One: The Flood” — Renaud Girard\n📅 Out February 1, 2027",
+      "hashtags": "#anachronie #thriller #timetravel #heist #paris #1910 #newbook #booktok #bookstagram #mustread #indieauthor #selfpublishing #scifi #suspense #historicalfiction #comingsoon #booklover #readersofinstagram #author #novel",
+      "media": [
+        "media/2026-12-21-anachronie-A1-en-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-21T22:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a1-en-tt",
+      "network": "tiktok",
+      "book": "anachronie",
+      "lang": "en",
+      "caption": "A gold coin from 1910. Mint condition. 🪙\nNo coin that old should look like this.\n\nSo where did it come from?\n🔔 Follow so you don’t miss a thing.\n\n📖 “Anachronie — Book One: The Flood” — Renaud Girard\n📅 Out February 1, 2027",
+      "hashtags": "#anachronie #booktok #thriller #timetravel #comingsoon",
+      "media": [
+        "media/2026-12-21-anachronie-A1-en-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-21T22:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l2-fr-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Une flamme ne perd rien à en allumer une autre. 🕯️\nCe que tu rayonnes se multiplie.\n\nÀ qui vas-tu transmettre un peu de lumière aujourd’hui ? 👇\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #vibration #bienetre #spiritualite #paixinterieure #confianceensoi #bookstagram #booktok #livre #lecture #livrefrancais #auteur #ecrivain #auteurfrancais #autoedition #auteurindependant #citation #inspiration #kindle",
+      "media": [
+        "media/2026-12-22-rayonnement-L2-fr-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-22T11:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l2-fr-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Une flamme ne perd rien à en allumer une autre. 🕯️\nCe que tu rayonnes se multiplie.\n\nÀ qui vas-tu transmettre un peu de lumière aujourd’hui ? 👇\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livre #auteur",
+      "media": [
+        "media/2026-12-22-rayonnement-L2-fr-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-22T11:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l2-en-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "A flame loses nothing by lighting another. 🕯️\nWhat you radiate multiplies.\n\nWho will you pass a little light to today? 👇\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selflove #selfgrowth #personaldevelopment #vibration #spirituality #innerpeace #mindset #booktok #bookstagram #selfhelpbooks #mustread #author #indieauthor #selfpublishing #writersofinstagram #quotes #inspiration #kindle #bookrecommendations",
+      "media": [
+        "media/2026-12-22-rayonnement-L2-en-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-22T17:00:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l2-en-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "A flame loses nothing by lighting another. 🕯️\nWhat you radiate multiplies.\n\nWho will you pass a little light to today? 👇\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selfhelpbooks #booktok #mustread #author",
+      "media": [
+        "media/2026-12-22-rayonnement-L2-en-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-22T17:00:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a2-fr-ig",
+      "network": "instagram",
+      "book": "anachronie",
+      "lang": "fr",
+      "caption": "Chaque matin, elle entre dans ce café.\nElle ne sait pas qui il est.\nLui se souvient de tout. ☕\n\n🔔 Abonne-toi pour la suite.\n\n📖 « Anachronie — Tome 1 : La Crue » — Renaud Girard\n📅 Sortie le 1er février 2027",
+      "hashtags": "#anachronie #roman #thriller #voyagedansletemps #casse #paris1910 #cruedeparis #livre #lecture #booktok #bookstagram #nouveauroman #auteurfrancais #autoedition #auteurindependant #sciencefiction #suspense #ecrivain #livrefrancais #bientotdisponible",
+      "media": [
+        "media/2026-12-22-anachronie-A2-fr-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-22T17:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a2-fr-tt",
+      "network": "tiktok",
+      "book": "anachronie",
+      "lang": "fr",
+      "caption": "Chaque matin, elle entre dans ce café.\nElle ne sait pas qui il est.\nLui se souvient de tout. ☕\n\n🔔 Abonne-toi pour la suite.\n\n📖 « Anachronie — Tome 1 : La Crue » — Renaud Girard\n📅 Sortie le 1er février 2027",
+      "hashtags": "#anachronie #booktok #thriller #voyagedansletemps #roman",
+      "media": [
+        "media/2026-12-22-anachronie-A2-fr-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-22T17:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a2-en-ig",
+      "network": "instagram",
+      "book": "anachronie",
+      "lang": "en",
+      "caption": "Every morning, she walks into this café.\nShe doesn’t know who he is.\nHe remembers everything. ☕\n\n🔔 Follow for what comes next.\n\n📖 “Anachronie — Book One: The Flood” — Renaud Girard\n📅 Out February 1, 2027",
+      "hashtags": "#anachronie #thriller #timetravel #heist #paris #1910 #newbook #booktok #bookstagram #mustread #indieauthor #selfpublishing #scifi #suspense #historicalfiction #comingsoon #booklover #readersofinstagram #author #novel",
+      "media": [
+        "media/2026-12-22-anachronie-A2-en-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-22T22:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a2-en-tt",
+      "network": "tiktok",
+      "book": "anachronie",
+      "lang": "en",
+      "caption": "Every morning, she walks into this café.\nShe doesn’t know who he is.\nHe remembers everything. ☕\n\n🔔 Follow for what comes next.\n\n📖 “Anachronie — Book One: The Flood” — Renaud Girard\n📅 Out February 1, 2027",
+      "hashtags": "#anachronie #booktok #thriller #timetravel #comingsoon",
+      "media": [
+        "media/2026-12-22-anachronie-A2-en-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-22T22:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l3-fr-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Le monde est ton reflet. 🪞\nChange ce que tu es… et le reflet change avec toi.\n\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #vibration #bienetre #spiritualite #paixinterieure #confianceensoi #bookstagram #booktok #livre #lecture #livrefrancais #auteur #ecrivain #auteurfrancais #autoedition #auteurindependant #citation #inspiration #kindle",
+      "media": [
+        "media/2026-12-23-rayonnement-L3-fr-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-23T11:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l3-fr-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Le monde est ton reflet. 🪞\nChange ce que tu es… et le reflet change avec toi.\n\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livre #auteur",
+      "media": [
+        "media/2026-12-23-rayonnement-L3-fr-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-23T11:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l3-en-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "The world is your reflection. 🪞\nChange who you are… and the reflection changes with you.\n\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selflove #selfgrowth #personaldevelopment #vibration #spirituality #innerpeace #mindset #booktok #bookstagram #selfhelpbooks #mustread #author #indieauthor #selfpublishing #writersofinstagram #quotes #inspiration #kindle #bookrecommendations",
+      "media": [
+        "media/2026-12-23-rayonnement-L3-en-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-23T17:00:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l3-en-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "The world is your reflection. 🪞\nChange who you are… and the reflection changes with you.\n\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selfhelpbooks #booktok #mustread #author",
+      "media": [
+        "media/2026-12-23-rayonnement-L3-en-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-23T17:00:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a3-fr-ig",
+      "network": "instagram",
+      "book": "anachronie",
+      "lang": "fr",
+      "caption": "Six inconnus. Une porte dans le temps. ⏳\nUne heure pour revenir. Pas une de plus.\n\nToi, tu la franchirais ? 👇\n🔔 Abonne-toi pour ne rien rater.\n\n📖 « Anachronie — Tome 1 : La Crue » — Renaud Girard\n📅 Sortie le 1er février 2027",
+      "hashtags": "#anachronie #roman #thriller #voyagedansletemps #casse #paris1910 #cruedeparis #livre #lecture #booktok #bookstagram #nouveauroman #auteurfrancais #autoedition #auteurindependant #sciencefiction #suspense #ecrivain #livrefrancais #bientotdisponible",
+      "media": [
+        "media/2026-12-23-anachronie-A3-fr-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-23T17:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a3-fr-tt",
+      "network": "tiktok",
+      "book": "anachronie",
+      "lang": "fr",
+      "caption": "Six inconnus. Une porte dans le temps. ⏳\nUne heure pour revenir. Pas une de plus.\n\nToi, tu la franchirais ? 👇\n🔔 Abonne-toi pour ne rien rater.\n\n📖 « Anachronie — Tome 1 : La Crue » — Renaud Girard\n📅 Sortie le 1er février 2027",
+      "hashtags": "#anachronie #booktok #thriller #voyagedansletemps #roman",
+      "media": [
+        "media/2026-12-23-anachronie-A3-fr-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-23T17:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a3-en-ig",
+      "network": "instagram",
+      "book": "anachronie",
+      "lang": "en",
+      "caption": "Six strangers. A door in time. ⏳\nOne hour to come back. Not one more.\n\nWould you step through? 👇\n🔔 Follow so you don’t miss a thing.\n\n📖 “Anachronie — Book One: The Flood” — Renaud Girard\n📅 Out February 1, 2027",
+      "hashtags": "#anachronie #thriller #timetravel #heist #paris #1910 #newbook #booktok #bookstagram #mustread #indieauthor #selfpublishing #scifi #suspense #historicalfiction #comingsoon #booklover #readersofinstagram #author #novel",
+      "media": [
+        "media/2026-12-23-anachronie-A3-en-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-23T22:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a3-en-tt",
+      "network": "tiktok",
+      "book": "anachronie",
+      "lang": "en",
+      "caption": "Six strangers. A door in time. ⏳\nOne hour to come back. Not one more.\n\nWould you step through? 👇\n🔔 Follow so you don’t miss a thing.\n\n📖 “Anachronie — Book One: The Flood” — Renaud Girard\n📅 Out February 1, 2027",
+      "hashtags": "#anachronie #booktok #thriller #timetravel #comingsoon",
+      "media": [
+        "media/2026-12-23-anachronie-A3-en-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-23T22:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l4-fr-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Le lotus pousse dans la boue. 🪷\nIl ne force rien. Il s’ouvre.\n\nBelle veille de Noël à toi ✨\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #vibration #bienetre #spiritualite #paixinterieure #confianceensoi #bookstagram #booktok #livre #lecture #livrefrancais #auteur #ecrivain #auteurfrancais #autoedition #auteurindependant #citation #inspiration #kindle",
+      "media": [
+        "media/2026-12-24-rayonnement-L4-fr-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-24T11:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l4-fr-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Le lotus pousse dans la boue. 🪷\nIl ne force rien. Il s’ouvre.\n\nBelle veille de Noël à toi ✨\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livre #auteur",
+      "media": [
+        "media/2026-12-24-rayonnement-L4-fr-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-24T11:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l4-en-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "The lotus grows in mud. 🪷\nIt forces nothing. It opens.\n\nHave a beautiful Christmas Eve ✨\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selflove #selfgrowth #personaldevelopment #vibration #spirituality #innerpeace #mindset #booktok #bookstagram #selfhelpbooks #mustread #author #indieauthor #selfpublishing #writersofinstagram #quotes #inspiration #kindle #bookrecommendations",
+      "media": [
+        "media/2026-12-24-rayonnement-L4-en-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-24T17:00:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l4-en-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "The lotus grows in mud. 🪷\nIt forces nothing. It opens.\n\nHave a beautiful Christmas Eve ✨\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selfhelpbooks #booktok #mustread #author",
+      "media": [
+        "media/2026-12-24-rayonnement-L4-en-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-24T17:00:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a4-fr-ig",
+      "network": "instagram",
+      "book": "anachronie",
+      "lang": "fr",
+      "caption": "Paris, janvier 1910. 🌊\nLa Seine a envahi les rues.\nLe moment parfait pour un casse.\n\n🔔 Abonne-toi pour la suite.\n\n📖 « Anachronie — Tome 1 : La Crue » — Renaud Girard\n📅 Sortie le 1er février 2027",
+      "hashtags": "#anachronie #roman #thriller #voyagedansletemps #casse #paris1910 #cruedeparis #livre #lecture #booktok #bookstagram #nouveauroman #auteurfrancais #autoedition #auteurindependant #sciencefiction #suspense #ecrivain #livrefrancais #bientotdisponible",
+      "media": [
+        "media/2026-12-24-anachronie-A4-fr-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-24T17:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a4-fr-tt",
+      "network": "tiktok",
+      "book": "anachronie",
+      "lang": "fr",
+      "caption": "Paris, janvier 1910. 🌊\nLa Seine a envahi les rues.\nLe moment parfait pour un casse.\n\n🔔 Abonne-toi pour la suite.\n\n📖 « Anachronie — Tome 1 : La Crue » — Renaud Girard\n📅 Sortie le 1er février 2027",
+      "hashtags": "#anachronie #booktok #thriller #voyagedansletemps #roman",
+      "media": [
+        "media/2026-12-24-anachronie-A4-fr-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-24T17:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a4-en-ig",
+      "network": "instagram",
+      "book": "anachronie",
+      "lang": "en",
+      "caption": "Paris, January 1910. 🌊\nThe Seine has flooded the streets.\nThe perfect moment for a heist.\n\n🔔 Follow for what comes next.\n\n📖 “Anachronie — Book One: The Flood” — Renaud Girard\n📅 Out February 1, 2027",
+      "hashtags": "#anachronie #thriller #timetravel #heist #paris #1910 #newbook #booktok #bookstagram #mustread #indieauthor #selfpublishing #scifi #suspense #historicalfiction #comingsoon #booklover #readersofinstagram #author #novel",
+      "media": [
+        "media/2026-12-24-anachronie-A4-en-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-24T22:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a4-en-tt",
+      "network": "tiktok",
+      "book": "anachronie",
+      "lang": "en",
+      "caption": "Paris, January 1910. 🌊\nThe Seine has flooded the streets.\nThe perfect moment for a heist.\n\n🔔 Follow for what comes next.\n\n📖 “Anachronie — Book One: The Flood” — Renaud Girard\n📅 Out February 1, 2027",
+      "hashtags": "#anachronie #booktok #thriller #timetravel #comingsoon",
+      "media": [
+        "media/2026-12-24-anachronie-A4-en-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-24T22:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l5-fr-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Tu n’as pas besoin de plus d’efforts.\nTu as besoin de plus de lumière. ✨\n\nJoyeux Noël à toi et à ceux que tu aimes 🎄\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #vibration #bienetre #spiritualite #paixinterieure #confianceensoi #bookstagram #booktok #livre #lecture #livrefrancais #auteur #ecrivain #auteurfrancais #autoedition #auteurindependant #citation #inspiration #kindle",
+      "media": [
+        "media/2026-12-25-rayonnement-L5-fr-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-25T11:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l5-fr-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Tu n’as pas besoin de plus d’efforts.\nTu as besoin de plus de lumière. ✨\n\nJoyeux Noël à toi et à ceux que tu aimes 🎄\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livre #auteur",
+      "media": [
+        "media/2026-12-25-rayonnement-L5-fr-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-25T11:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l5-en-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "You don’t need more effort.\nYou need more light. ✨\n\nMerry Christmas to you and the people you love 🎄\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selflove #selfgrowth #personaldevelopment #vibration #spirituality #innerpeace #mindset #booktok #bookstagram #selfhelpbooks #mustread #author #indieauthor #selfpublishing #writersofinstagram #quotes #inspiration #kindle #bookrecommendations",
+      "media": [
+        "media/2026-12-25-rayonnement-L5-en-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-25T17:00:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l5-en-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "You don’t need more effort.\nYou need more light. ✨\n\nMerry Christmas to you and the people you love 🎄\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selfhelpbooks #booktok #mustread #author",
+      "media": [
+        "media/2026-12-25-rayonnement-L5-en-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-25T17:00:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a5-fr-ig",
+      "network": "instagram",
+      "book": "anachronie",
+      "lang": "fr",
+      "caption": "3 h 12. ⏱️\nQui n’est pas dans le cercle… reste en 1910.\n\n🔔 Abonne-toi pour ne rien rater.\n\n📖 « Anachronie — Tome 1 : La Crue » — Renaud Girard\n📅 Sortie le 1er février 2027",
+      "hashtags": "#anachronie #roman #thriller #voyagedansletemps #casse #paris1910 #cruedeparis #livre #lecture #booktok #bookstagram #nouveauroman #auteurfrancais #autoedition #auteurindependant #sciencefiction #suspense #ecrivain #livrefrancais #bientotdisponible",
+      "media": [
+        "media/2026-12-25-anachronie-A5-fr-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-25T17:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a5-fr-tt",
+      "network": "tiktok",
+      "book": "anachronie",
+      "lang": "fr",
+      "caption": "3 h 12. ⏱️\nQui n’est pas dans le cercle… reste en 1910.\n\n🔔 Abonne-toi pour ne rien rater.\n\n📖 « Anachronie — Tome 1 : La Crue » — Renaud Girard\n📅 Sortie le 1er février 2027",
+      "hashtags": "#anachronie #booktok #thriller #voyagedansletemps #roman",
+      "media": [
+        "media/2026-12-25-anachronie-A5-fr-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-25T17:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a5-en-ig",
+      "network": "instagram",
+      "book": "anachronie",
+      "lang": "en",
+      "caption": "3:12 a.m. ⏱️\nWhoever isn’t in the circle… stays in 1910.\n\n🔔 Follow so you don’t miss a thing.\n\n📖 “Anachronie — Book One: The Flood” — Renaud Girard\n📅 Out February 1, 2027",
+      "hashtags": "#anachronie #thriller #timetravel #heist #paris #1910 #newbook #booktok #bookstagram #mustread #indieauthor #selfpublishing #scifi #suspense #historicalfiction #comingsoon #booklover #readersofinstagram #author #novel",
+      "media": [
+        "media/2026-12-25-anachronie-A5-en-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-25T22:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a5-en-tt",
+      "network": "tiktok",
+      "book": "anachronie",
+      "lang": "en",
+      "caption": "3:12 a.m. ⏱️\nWhoever isn’t in the circle… stays in 1910.\n\n🔔 Follow so you don’t miss a thing.\n\n📖 “Anachronie — Book One: The Flood” — Renaud Girard\n📅 Out February 1, 2027",
+      "hashtags": "#anachronie #booktok #thriller #timetravel #comingsoon",
+      "media": [
+        "media/2026-12-25-anachronie-A5-en-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-25T22:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l6-fr-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "L’aimant force. Le soleil rayonne. ☀️\nDevine vers lequel on va naturellement.\n\nEt toi, tu es plutôt aimant ou soleil ? 👇\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #vibration #bienetre #spiritualite #paixinterieure #confianceensoi #bookstagram #booktok #livre #lecture #livrefrancais #auteur #ecrivain #auteurfrancais #autoedition #auteurindependant #citation #inspiration #kindle",
+      "media": [
+        "media/2026-12-26-rayonnement-L6-fr-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-26T11:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l6-fr-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "L’aimant force. Le soleil rayonne. ☀️\nDevine vers lequel on va naturellement.\n\nEt toi, tu es plutôt aimant ou soleil ? 👇\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livre #auteur",
+      "media": [
+        "media/2026-12-26-rayonnement-L6-fr-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-26T11:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l6-en-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "A magnet pulls. The sun shines. ☀️\nGuess which one we’re drawn to.\n\nSo are you more magnet or sun? 👇\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selflove #selfgrowth #personaldevelopment #vibration #spirituality #innerpeace #mindset #booktok #bookstagram #selfhelpbooks #mustread #author #indieauthor #selfpublishing #writersofinstagram #quotes #inspiration #kindle #bookrecommendations",
+      "media": [
+        "media/2026-12-26-rayonnement-L6-en-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-26T17:00:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l6-en-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "A magnet pulls. The sun shines. ☀️\nGuess which one we’re drawn to.\n\nSo are you more magnet or sun? 👇\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selfhelpbooks #booktok #mustread #author",
+      "media": [
+        "media/2026-12-26-rayonnement-L6-en-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-26T17:00:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a6-fr-ig",
+      "network": "instagram",
+      "book": "anachronie",
+      "lang": "fr",
+      "caption": "L’or de la Banque de France.\nSous trois mètres d’eau glacée.\n72 heures pour le prendre. 🔐\n\n🔔 Abonne-toi pour la suite.\n\n📖 « Anachronie — Tome 1 : La Crue » — Renaud Girard\n📅 Sortie le 1er février 2027",
+      "hashtags": "#anachronie #roman #thriller #voyagedansletemps #casse #paris1910 #cruedeparis #livre #lecture #booktok #bookstagram #nouveauroman #auteurfrancais #autoedition #auteurindependant #sciencefiction #suspense #ecrivain #livrefrancais #bientotdisponible",
+      "media": [
+        "media/2026-12-26-anachronie-A6-fr-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-26T17:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a6-fr-tt",
+      "network": "tiktok",
+      "book": "anachronie",
+      "lang": "fr",
+      "caption": "L’or de la Banque de France.\nSous trois mètres d’eau glacée.\n72 heures pour le prendre. 🔐\n\n🔔 Abonne-toi pour la suite.\n\n📖 « Anachronie — Tome 1 : La Crue » — Renaud Girard\n📅 Sortie le 1er février 2027",
+      "hashtags": "#anachronie #booktok #thriller #voyagedansletemps #roman",
+      "media": [
+        "media/2026-12-26-anachronie-A6-fr-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-26T17:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a6-en-ig",
+      "network": "instagram",
+      "book": "anachronie",
+      "lang": "en",
+      "caption": "The gold of the Banque de France.\nUnder ten feet of icy water.\n72 hours to take it. 🔐\n\n🔔 Follow for what comes next.\n\n📖 “Anachronie — Book One: The Flood” — Renaud Girard\n📅 Out February 1, 2027",
+      "hashtags": "#anachronie #thriller #timetravel #heist #paris #1910 #newbook #booktok #bookstagram #mustread #indieauthor #selfpublishing #scifi #suspense #historicalfiction #comingsoon #booklover #readersofinstagram #author #novel",
+      "media": [
+        "media/2026-12-26-anachronie-A6-en-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-26T22:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a6-en-tt",
+      "network": "tiktok",
+      "book": "anachronie",
+      "lang": "en",
+      "caption": "The gold of the Banque de France.\nUnder ten feet of icy water.\n72 hours to take it. 🔐\n\n🔔 Follow for what comes next.\n\n📖 “Anachronie — Book One: The Flood” — Renaud Girard\n📅 Out February 1, 2027",
+      "hashtags": "#anachronie #booktok #thriller #timetravel #comingsoon",
+      "media": [
+        "media/2026-12-26-anachronie-A6-en-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-26T22:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l7-fr-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Arrête d’attendre que la vie frappe à ta porte.\nOuvre la fenêtre. 🦋\nCe qui te ressemble entrera.\n\nBon dimanche ☕\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #vibration #bienetre #spiritualite #paixinterieure #confianceensoi #bookstagram #booktok #livre #lecture #livrefrancais #auteur #ecrivain #auteurfrancais #autoedition #auteurindependant #citation #inspiration #kindle",
+      "media": [
+        "media/2026-12-27-rayonnement-L7-fr-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-27T11:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l7-fr-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "fr",
+      "caption": "Arrête d’attendre que la vie frappe à ta porte.\nOuvre la fenêtre. 🦋\nCe qui te ressemble entrera.\n\nBon dimanche ☕\n👉 Lien en bio\n\n📖 « La Loi du Rayonnement » — Renaud Girard",
+      "hashtags": "#loidelattraction #developpementpersonnel #booktok #livre #auteur",
+      "media": [
+        "media/2026-12-27-rayonnement-L7-fr-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-27T11:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l7-en-ig",
+      "network": "instagram",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "Stop waiting for life to knock.\nOpen the window. 🦋\nWhat matches you will come in.\n\nHappy Sunday ☕\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selflove #selfgrowth #personaldevelopment #vibration #spirituality #innerpeace #mindset #booktok #bookstagram #selfhelpbooks #mustread #author #indieauthor #selfpublishing #writersofinstagram #quotes #inspiration #kindle #bookrecommendations",
+      "media": [
+        "media/2026-12-27-rayonnement-L7-en-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-27T17:00:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-l7-en-tt",
+      "network": "tiktok",
+      "book": "rayonnement",
+      "lang": "en",
+      "caption": "Stop waiting for life to knock.\nOpen the window. 🦋\nWhat matches you will come in.\n\nHappy Sunday ☕\n👉 Link in bio\n\n📖 “The Law of Radiance” — Renaud Girard",
+      "hashtags": "#lawofattraction #selfhelpbooks #booktok #mustread #author",
+      "media": [
+        "media/2026-12-27-rayonnement-L7-en-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-27T17:00:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a7-fr-ig",
+      "network": "instagram",
+      "book": "anachronie",
+      "lang": "fr",
+      "caption": "Le casse du siècle a eu lieu il y a 117 ans.\nIls n’y étaient pas encore. 🚪\n\nRendez-vous le 1er février.\n🔔 Abonne-toi pour ne rien rater.\n\n📖 « Anachronie — Tome 1 : La Crue » — Renaud Girard\n📅 Sortie le 1er février 2027",
+      "hashtags": "#anachronie #roman #thriller #voyagedansletemps #casse #paris1910 #cruedeparis #livre #lecture #booktok #bookstagram #nouveauroman #auteurfrancais #autoedition #auteurindependant #sciencefiction #suspense #ecrivain #livrefrancais #bientotdisponible",
+      "media": [
+        "media/2026-12-27-anachronie-A7-fr-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-27T17:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a7-fr-tt",
+      "network": "tiktok",
+      "book": "anachronie",
+      "lang": "fr",
+      "caption": "Le casse du siècle a eu lieu il y a 117 ans.\nIls n’y étaient pas encore. 🚪\n\nRendez-vous le 1er février.\n🔔 Abonne-toi pour ne rien rater.\n\n📖 « Anachronie — Tome 1 : La Crue » — Renaud Girard\n📅 Sortie le 1er février 2027",
+      "hashtags": "#anachronie #booktok #thriller #voyagedansletemps #roman",
+      "media": [
+        "media/2026-12-27-anachronie-A7-fr-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-27T17:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a7-en-ig",
+      "network": "instagram",
+      "book": "anachronie",
+      "lang": "en",
+      "caption": "The heist of the century happened 117 years ago.\nThey weren’t there yet. 🚪\n\nSee you on February 1.\n🔔 Follow so you don’t miss a thing.\n\n📖 “Anachronie — Book One: The Flood” — Renaud Girard\n📅 Out February 1, 2027",
+      "hashtags": "#anachronie #thriller #timetravel #heist #paris #1910 #newbook #booktok #bookstagram #mustread #indieauthor #selfpublishing #scifi #suspense #historicalfiction #comingsoon #booklover #readersofinstagram #author #novel",
+      "media": [
+        "media/2026-12-27-anachronie-A7-en-ig.mp4"
+      ],
+      "scheduledAt": "2026-12-27T22:30:00Z",
+      "status": "planned"
+    },
+    {
+      "id": "s52-a7-en-tt",
+      "network": "tiktok",
+      "book": "anachronie",
+      "lang": "en",
+      "caption": "The heist of the century happened 117 years ago.\nThey weren’t there yet. 🚪\n\nSee you on February 1.\n🔔 Follow so you don’t miss a thing.\n\n📖 “Anachronie — Book One: The Flood” — Renaud Girard\n📅 Out February 1, 2027",
+      "hashtags": "#anachronie #booktok #thriller #timetravel #comingsoon",
+      "media": [
+        "media/2026-12-27-anachronie-A7-en-tt.mp4"
+      ],
+      "scheduledAt": "2026-12-27T22:30:00Z",
+      "status": "planned"
     }
   ]
 }
