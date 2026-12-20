@@ -1540,7 +1540,10 @@
         "media/2026-12-20-promo-merci-fr.mp4"
       ],
       "scheduledAt": "2026-12-20T10:00:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-20T10:04:22.286Z",
+      "igMediaId": "18154126978563721",
+      "storyId": "18380350612244669"
     },
     {
       "id": "promo-merci-20-fr-tt",
