@@ -1606,7 +1606,10 @@
         "media/2026-12-21-rayonnement-L1-fr-ig.mp4"
       ],
       "scheduledAt": "2026-12-21T11:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-21T11:31:39.229Z",
+      "igMediaId": "18183719281448320",
+      "storyId": "18124172345105884"
     },
     {
       "id": "s52-l1-fr-tt",
