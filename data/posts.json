@@ -1664,7 +1664,10 @@
         "media/2026-12-21-anachronie-A1-fr-ig.mp4"
       ],
       "scheduledAt": "2026-12-21T17:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-21T17:32:50.661Z",
+      "igMediaId": "17885255016651666",
+      "storyId": "18007800381040819"
     },
     {
       "id": "s52-a1-fr-tt",
