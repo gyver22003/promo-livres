@@ -1784,7 +1784,10 @@
         "media/2026-12-22-anachronie-A2-fr-ig.mp4"
       ],
       "scheduledAt": "2026-12-22T17:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-22T17:31:18.474Z",
+      "igMediaId": "18107943254051447",
+      "storyId": "18109829255458564"
     },
     {
       "id": "s52-a2-fr-tt",
