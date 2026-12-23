@@ -1929,7 +1929,10 @@
         "media/2026-12-23-anachronie-A3-en-ig.mp4"
       ],
       "scheduledAt": "2026-12-23T22:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-23T22:32:41.848Z",
+      "igMediaId": "18132950234492714",
+      "storyId": "17916888429575975"
     },
     {
       "id": "s52-a3-en-tt",
