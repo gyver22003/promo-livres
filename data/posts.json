@@ -1900,7 +1900,10 @@
         "media/2026-12-23-anachronie-A3-fr-ig.mp4"
       ],
       "scheduledAt": "2026-12-23T17:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-23T17:30:50.069Z",
+      "igMediaId": "18037133399883597",
+      "storyId": "18115415036243222"
     },
     {
       "id": "s52-a3-fr-tt",
