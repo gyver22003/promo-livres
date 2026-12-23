@@ -1871,7 +1871,10 @@
         "media/2026-12-23-rayonnement-L3-en-ig.mp4"
       ],
       "scheduledAt": "2026-12-23T17:00:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-23T17:05:16.355Z",
+      "igMediaId": "18121661087044302",
+      "storyId": "18139607006501636"
     },
     {
       "id": "s52-l3-en-tt",
