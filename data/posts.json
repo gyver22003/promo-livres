@@ -1995,7 +1995,10 @@
         "media/2026-12-24-rayonnement-L4-en-ig.mp4"
       ],
       "scheduledAt": "2026-12-24T17:00:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-24T17:03:01.175Z",
+      "igMediaId": "18109264361641949",
+      "storyId": "18296555857291880"
     },
     {
       "id": "s52-l4-en-tt",
