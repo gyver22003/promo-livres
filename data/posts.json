@@ -2053,7 +2053,10 @@
         "media/2026-12-24-anachronie-A4-en-ig.mp4"
       ],
       "scheduledAt": "2026-12-24T22:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-24T22:31:57.564Z",
+      "igMediaId": "18458870842130454",
+      "storyId": "18124354657972261"
     },
     {
       "id": "s52-a4-en-tt",
