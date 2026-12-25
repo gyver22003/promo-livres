@@ -2169,7 +2169,10 @@
         "media/2026-12-25-anachronie-A5-en-ig.mp4"
       ],
       "scheduledAt": "2026-12-25T22:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-25T22:34:43.302Z",
+      "igMediaId": "18152873731605274",
+      "storyId": "17960408058342800"
     },
     {
       "id": "s52-a5-en-tt",
