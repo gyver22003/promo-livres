@@ -2082,7 +2082,10 @@
         "media/2026-12-25-rayonnement-L5-fr-ig.mp4"
       ],
       "scheduledAt": "2026-12-25T11:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-25T11:31:51.546Z",
+      "igMediaId": "17993588793085945",
+      "storyId": "18348450886259897"
     },
     {
       "id": "s52-l5-fr-tt",
