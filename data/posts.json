@@ -2293,7 +2293,10 @@
         "media/2026-12-26-anachronie-A6-en-ig.mp4"
       ],
       "scheduledAt": "2026-12-26T22:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-26T22:32:30.971Z",
+      "igMediaId": "18084213926749528",
+      "storyId": "18157583461553791"
     },
     {
       "id": "s52-a6-en-tt",
