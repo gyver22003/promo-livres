@@ -1,0 +1,13 @@
+{
+  "id": "A4-crue-test",
+  "statut": "a_faire",
+  "image": "ltx/images/A4.jpg",
+  "prompt": "Cinematic night shot, Paris, January 1910, a street completely flooded by the Seine. The camera slowly dollies forward along the wet wooden footbridge. A man in a long dark coat and bowler hat walks slowly away from the camera on the planks. The gas street lamps flicker softly, their warm golden reflections shimmering and rippling on the black water. A small wooden rowboat rocks gently, a boatman pushes it with a long oar. Thin cold mist drifts slowly between the Haussmann buildings. Realistic, moody, mysterious thriller atmosphere, natural motion. Audio: lapping water against the boards, slow footsteps creaking on wet wood, an oar splashing softly, distant church bell, faint cold wind.",
+  "negatif": "text, letters, subtitles, watermark, logo, modern cars, people running, fast camera motion, distortion, blurry, flicker artifacts, music",
+  "duree_s": 5,
+  "largeur": 544,
+  "hauteur": 960,
+  "fps": 24,
+  "etapes": 8,
+  "cfg": 1.0
+}
