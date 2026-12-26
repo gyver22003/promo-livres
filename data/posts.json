@@ -2235,7 +2235,10 @@
         "media/2026-12-26-rayonnement-L6-en-ig.mp4"
       ],
       "scheduledAt": "2026-12-26T17:00:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-26T17:00:43.084Z",
+      "igMediaId": "18351171469256297",
+      "storyId": "17969044449256827"
     },
     {
       "id": "s52-l6-en-tt",
