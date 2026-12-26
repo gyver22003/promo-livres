@@ -1982,7 +1982,8 @@
         "media/2026-12-24-rayonnement-L4-fr-tt.mp4"
       ],
       "scheduledAt": "2026-12-24T11:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-24T11:30:00Z"
     },
     {
       "id": "s52-l4-en-ig",
@@ -2011,7 +2012,8 @@
         "media/2026-12-24-rayonnement-L4-en-tt.mp4"
       ],
       "scheduledAt": "2026-12-24T17:00:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-24T17:00:00Z"
     },
     {
       "id": "s52-a4-fr-ig",
@@ -2040,7 +2042,8 @@
         "media/2026-12-24-anachronie-A4-fr-tt.mp4"
       ],
       "scheduledAt": "2026-12-24T17:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-24T17:30:00Z"
     },
     {
       "id": "s52-a4-en-ig",
@@ -2069,7 +2072,8 @@
         "media/2026-12-24-anachronie-A4-en-tt.mp4"
       ],
       "scheduledAt": "2026-12-24T22:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-24T22:30:00Z"
     },
     {
       "id": "s52-l5-fr-ig",
@@ -2098,7 +2102,8 @@
         "media/2026-12-25-rayonnement-L5-fr-tt.mp4"
       ],
       "scheduledAt": "2026-12-25T11:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-25T11:30:00Z"
     },
     {
       "id": "s52-l5-en-ig",
@@ -2127,7 +2132,8 @@
         "media/2026-12-25-rayonnement-L5-en-tt.mp4"
       ],
       "scheduledAt": "2026-12-25T17:00:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-25T17:00:00Z"
     },
     {
       "id": "s52-a5-fr-ig",
@@ -2156,7 +2162,8 @@
         "media/2026-12-25-anachronie-A5-fr-tt.mp4"
       ],
       "scheduledAt": "2026-12-25T17:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-25T17:30:00Z"
     },
     {
       "id": "s52-a5-en-ig",
@@ -2185,7 +2192,8 @@
         "media/2026-12-25-anachronie-A5-en-tt.mp4"
       ],
       "scheduledAt": "2026-12-25T22:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-25T22:30:00Z"
     },
     {
       "id": "s52-l6-fr-ig",
