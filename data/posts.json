@@ -2413,7 +2413,10 @@
         "media/2026-12-27-anachronie-A7-en-ig.mp4"
       ],
       "scheduledAt": "2026-12-27T22:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-27T22:34:38.372Z",
+      "igMediaId": "18142565755648463",
+      "storyId": "18115545017189404"
     },
     {
       "id": "s52-a7-en-tt",
