@@ -2222,7 +2222,8 @@
         "media/2026-12-26-rayonnement-L6-fr-tt.mp4"
       ],
       "scheduledAt": "2026-12-26T11:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-26T11:30:00Z"
     },
     {
       "id": "s52-l6-en-ig",
@@ -2251,7 +2252,8 @@
         "media/2026-12-26-rayonnement-L6-en-tt.mp4"
       ],
       "scheduledAt": "2026-12-26T17:00:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-26T17:00:00Z"
     },
     {
       "id": "s52-a6-fr-ig",
@@ -2280,7 +2282,8 @@
         "media/2026-12-26-anachronie-A6-fr-tt.mp4"
       ],
       "scheduledAt": "2026-12-26T17:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-26T17:30:00Z"
     },
     {
       "id": "s52-a6-en-ig",
@@ -2309,7 +2312,8 @@
         "media/2026-12-26-anachronie-A6-en-tt.mp4"
       ],
       "scheduledAt": "2026-12-26T22:30:00Z",
-      "status": "planned"
+      "status": "done_manual",
+      "publishedAt": "2026-12-26T22:30:00Z"
     },
     {
       "id": "s52-l7-fr-ig",
