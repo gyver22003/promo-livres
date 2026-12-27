@@ -2355,7 +2355,10 @@
         "media/2026-12-27-rayonnement-L7-en-ig.mp4"
       ],
       "scheduledAt": "2026-12-27T17:00:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-27T17:04:03.068Z",
+      "igMediaId": "18074864090789822",
+      "storyId": "18123670759796168"
     },
     {
       "id": "s52-l7-en-tt",
