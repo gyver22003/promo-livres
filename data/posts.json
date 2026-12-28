@@ -2529,7 +2529,10 @@
         "media/2026-12-28-rayonnement-L9-en-ig.mp4"
       ],
       "scheduledAt": "2026-12-28T22:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-28T22:33:55.115Z",
+      "igMediaId": "18163695607523302",
+      "storyId": "18051500039838668"
     },
     {
       "id": "s53-l9-en-tt",
