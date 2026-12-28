@@ -2442,7 +2442,10 @@
         "media/2026-12-28-rayonnement-L8-fr-ig.mp4"
       ],
       "scheduledAt": "2026-12-28T11:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-28T11:34:41.762Z",
+      "igMediaId": "17919232314558632",
+      "storyId": "17965734489011448"
     },
     {
       "id": "s53-l8-fr-tt",
