@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renaud Girard — Auteur</title>
+<meta name="description" content="Les livres de Renaud Girard sur Amazon · Renaud Girard's books on Amazon">
+<meta property="og:title" content="Renaud Girard — Auteur / Author">
+<meta property="og:description" content="Anachronie · La Loi du Rayonnement">
+<meta property="og:image" content="anachronie-fr.jpg">
+<meta name="theme-color" content="#0d1117">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0d1117; --card:#161b24; --gold:#e8c37a; --ink:#f3ede2; --mute:#a9a397; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { min-height:100vh; background:radial-gradient(120% 60% at 50% 0%, #1d2533 0%, var(--bg) 60%); color:var(--ink);
+         font-family:Montserrat, system-ui, sans-serif; display:flex; justify-content:center; padding:44px 20px 36px; }
+  main { width:100%; max-width:440px; text-align:center; }
+  h1 { font-family:"Cormorant Garamond", Georgia, serif; font-size:44px; letter-spacing:.5px; line-height:1; }
+  .sub { color:var(--gold); font-size:12px; letter-spacing:3px; text-transform:uppercase; margin-top:10px; }
+  .covers { display:flex; justify-content:center; gap:14px; margin:30px 0 8px; }
+  .covers img { width:42%; max-width:170px; border-radius:6px; box-shadow:0 14px 34px rgba(0,0,0,.55); }
+  .covers img:first-child { transform:rotate(-3deg); } .covers img:last-child { transform:rotate(3deg); }
+  .news { font-size:13px; color:var(--mute); line-height:1.5; margin:18px 4px 26px; }
+  .news b { color:var(--gold); font-weight:700; }
+  .btn { display:flex; align-items:center; gap:14px; padding:17px 20px; margin-bottom:14px; border-radius:14px;
+         background:var(--card); border:1px solid #2a3140; color:var(--ink); text-decoration:none; text-align:left;
+         transition:transform .15s, border-color .15s; }
+  .btn:active, .btn:hover { transform:scale(.98); border-color:var(--gold); }
+  .btn.main { background:linear-gradient(135deg,#f0cf8a,#c99a4b); color:#1a1408; border:none; }
+  .flag { font-size:28px; line-height:1; }
+  .t { font-weight:700; font-size:16px; } .s { font-size:12px; opacity:.75; margin-top:3px; }
+  .arrow { margin-left:auto; font-size:20px; opacity:.6; }
+  footer { margin-top:28px; font-size:11px; color:#6c6a64; }
+  footer a { color:var(--mute); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Renaud Girard</h1>
+  <p class="sub" data-fr="Auteur" data-en="Author">Auteur</p>
+
+  <div class="covers">
+    <img id="c1" src="anachronie-fr.jpg" alt="Anachronie — Tome 1 : La Crue">
+    <img id="c2" src="loi-fr.jpg" alt="La Loi du Rayonnement">
+  </div>
+
+  <p class="news" data-fr="<b>Anachronie — Tome 1 : La Crue</b><br>Ebook en précommande · Ebook et broché le 1er février 2027"
+                  data-en="<b>Anachronie — Book One: The Flood</b><br>Ebook pre-order open · Ebook &amp; paperback out February 1, 2027"></p>
+
+  <a id="fr" class="btn" href="https://www.amazon.fr/stores/author/B0HX51Z5VT" target="_blank" rel="noopener">
+    <span class="flag">🇫🇷</span>
+    <span><div class="t">Mes livres sur Amazon.fr</div><div class="s">France · Belgique · Suisse · Canada</div></span>
+    <span class="arrow">›</span>
+  </a>
+  <a id="us" class="btn" href="https://www.amazon.com/stores/author/B0HX51Z5VT" target="_blank" rel="noopener">
+    <span class="flag">🇺🇸</span>
+    <span><div class="t">My books on Amazon.com</div><div class="s">English editions · USA &amp; worldwide</div></span>
+    <span class="arrow">›</span>
+  </a>
+  <a class="btn" href="https://www.instagram.com/renaudg54/" target="_blank" rel="noopener">
+    <span class="flag">📸</span>
+    <span><div class="t">Instagram</div><div class="s">@renaudg54</div></span>
+    <span class="arrow">›</span>
+  </a>
+
+  <footer>© 2026 Renaud Girard</footer>
+</main>
+<script>
+  // Langue du téléphone : anglais → page en anglais, bouton Amazon.com en premier.
+  var en = !/^fr/i.test(navigator.language || 'fr');
+  var L = en ? 'en' : 'fr';
+  document.documentElement.lang = L;
+  document.querySelectorAll('[data-fr]').forEach(function (e) { e.innerHTML = e.getAttribute('data-' + L); });
+  document.getElementById('c1').src = 'anachronie-' + L + '.jpg';
+  document.getElementById('c2').src = 'loi-' + L + '.jpg';
+  var first = document.getElementById(en ? 'us' : 'fr');
+  first.classList.add('main');
+  first.parentNode.insertBefore(first, document.getElementById(en ? 'fr' : 'us'));
+</script>
+</body>
+</html>
