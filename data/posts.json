@@ -2587,7 +2587,10 @@
         "media/2026-12-29-rayonnement-L10-en-ig.mp4"
       ],
       "scheduledAt": "2026-12-29T17:00:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-29T17:04:04.057Z",
+      "igMediaId": "18664309837010647",
+      "storyId": "18050775413684789"
     },
     {
       "id": "s53-l10-en-tt",
