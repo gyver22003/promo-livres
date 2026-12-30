@@ -2703,7 +2703,10 @@
         "media/2026-12-30-rayonnement-L11-en-ig.mp4"
       ],
       "scheduledAt": "2026-12-30T17:00:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-30T17:03:56.075Z",
+      "igMediaId": "17949353682393056",
+      "storyId": "17872158363674958"
     },
     {
       "id": "s53-l11-en-tt",
