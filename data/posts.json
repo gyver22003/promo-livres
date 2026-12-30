@@ -2761,7 +2761,10 @@
         "media/2026-12-30-rayonnement-L12-en-ig.mp4"
       ],
       "scheduledAt": "2026-12-30T22:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-30T22:32:10.950Z",
+      "igMediaId": "17960483082322844",
+      "storyId": "18110275496371291"
     },
     {
       "id": "s53-l12-en-tt",
