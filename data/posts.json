@@ -2790,7 +2790,10 @@
         "media/2026-12-31-rayonnement-L13-fr-ig.mp4"
       ],
       "scheduledAt": "2026-12-31T11:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-31T11:32:00.451Z",
+      "igMediaId": "18124228490519074",
+      "storyId": "17983636713163690"
     },
     {
       "id": "s53-l13-fr-tt",
