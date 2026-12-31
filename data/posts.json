@@ -2848,7 +2848,10 @@
         "media/2026-12-31-anachronie-A9-fr-ig.mp4"
       ],
       "scheduledAt": "2026-12-31T17:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2026-12-31T17:32:00.273Z",
+      "igMediaId": "18084759605749988",
+      "storyId": "18151722688580364"
     },
     {
       "id": "s53-a9-fr-tt",
