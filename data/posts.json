@@ -2574,7 +2574,7 @@
         "media/2026-12-29-rayonnement-L10-fr-tt.mp4"
       ],
       "scheduledAt": "2026-12-29T11:30:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-l10-en-ig",
@@ -2603,7 +2603,7 @@
         "media/2026-12-29-rayonnement-L10-en-tt.mp4"
       ],
       "scheduledAt": "2026-12-29T17:00:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-a8-fr-ig",
@@ -2632,7 +2632,7 @@
         "media/2026-12-29-anachronie-A8-fr-tt.mp4"
       ],
       "scheduledAt": "2026-12-29T17:30:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-a8-en-ig",
@@ -2661,7 +2661,7 @@
         "media/2026-12-29-anachronie-A8-en-tt.mp4"
       ],
       "scheduledAt": "2026-12-29T22:30:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-l11-fr-ig",
@@ -2690,7 +2690,7 @@
         "media/2026-12-30-rayonnement-L11-fr-tt.mp4"
       ],
       "scheduledAt": "2026-12-30T11:30:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-l11-en-ig",
@@ -2719,7 +2719,7 @@
         "media/2026-12-30-rayonnement-L11-en-tt.mp4"
       ],
       "scheduledAt": "2026-12-30T17:00:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-l12-fr-ig",
@@ -2748,7 +2748,7 @@
         "media/2026-12-30-rayonnement-L12-fr-tt.mp4"
       ],
       "scheduledAt": "2026-12-30T17:30:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-l12-en-ig",
@@ -2777,7 +2777,7 @@
         "media/2026-12-30-rayonnement-L12-en-tt.mp4"
       ],
       "scheduledAt": "2026-12-30T22:30:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-l13-fr-ig",
