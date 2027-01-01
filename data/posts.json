@@ -2906,7 +2906,10 @@
         "media/2027-01-01-anachronie-A10-fr-ig.mp4"
       ],
       "scheduledAt": "2027-01-01T11:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2027-01-01T11:35:09.176Z",
+      "igMediaId": "18140833033706799",
+      "storyId": "18406079605162272"
     },
     {
       "id": "s53-a10-fr-tt",
