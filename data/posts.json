@@ -2964,7 +2964,10 @@
         "media/2027-01-01-rayonnement-L14-fr-ig.mp4"
       ],
       "scheduledAt": "2027-01-01T17:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2027-01-01T17:30:47.764Z",
+      "igMediaId": "18018436601768832",
+      "storyId": "18115838884897798"
     },
     {
       "id": "s53-l14-fr-tt",
