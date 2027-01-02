@@ -3051,7 +3051,10 @@
         "media/2027-01-02-anachronie-A11-en-ig.mp4"
       ],
       "scheduledAt": "2027-01-02T17:00:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2027-01-02T17:04:53.341Z",
+      "igMediaId": "18138422605834908",
+      "storyId": "18109336364534347"
     },
     {
       "id": "s53-a11-en-tt",
