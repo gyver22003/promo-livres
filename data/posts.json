@@ -3080,7 +3080,10 @@
         "media/2027-01-02-anachronie-A12-fr-ig.mp4"
       ],
       "scheduledAt": "2027-01-02T17:30:00Z",
-      "status": "planned"
+      "status": "published",
+      "publishedAt": "2027-01-02T17:34:25.132Z",
+      "igMediaId": "18105724688536546",
+      "storyId": "17937329349166610"
     },
     {
       "id": "s53-a12-fr-tt",
