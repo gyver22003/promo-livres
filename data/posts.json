@@ -2806,7 +2806,7 @@
         "media/2026-12-31-rayonnement-L13-fr-tt.mp4"
       ],
       "scheduledAt": "2026-12-31T11:30:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-l13-en-ig",
@@ -2835,7 +2835,7 @@
         "media/2026-12-31-rayonnement-L13-en-tt.mp4"
       ],
       "scheduledAt": "2026-12-31T17:00:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-a9-fr-ig",
@@ -2864,7 +2864,7 @@
         "media/2026-12-31-anachronie-A9-fr-tt.mp4"
       ],
       "scheduledAt": "2026-12-31T17:30:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-a9-en-ig",
@@ -2893,7 +2893,7 @@
         "media/2026-12-31-anachronie-A9-en-tt.mp4"
       ],
       "scheduledAt": "2026-12-31T22:30:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-a10-fr-ig",
@@ -2922,7 +2922,7 @@
         "media/2027-01-01-anachronie-A10-fr-tt.mp4"
       ],
       "scheduledAt": "2027-01-01T11:30:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-a10-en-ig",
@@ -2951,7 +2951,7 @@
         "media/2027-01-01-anachronie-A10-en-tt.mp4"
       ],
       "scheduledAt": "2027-01-01T17:00:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-l14-fr-ig",
@@ -2980,7 +2980,7 @@
         "media/2027-01-01-rayonnement-L14-fr-tt.mp4"
       ],
       "scheduledAt": "2027-01-01T17:30:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-l14-en-ig",
@@ -3009,7 +3009,7 @@
         "media/2027-01-01-rayonnement-L14-en-tt.mp4"
       ],
       "scheduledAt": "2027-01-01T22:30:00Z",
-      "status": "planned"
+      "status": "done_manual"
     },
     {
       "id": "s53-a11-fr-ig",
